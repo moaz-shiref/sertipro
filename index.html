@@ -1,0 +1,2295 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سيرتي Pro VIP | صانع CV عالمي، تعديل صور احترافي، تصميم إعلانات، وذكاء اصطناعي</title>
+    <meta name="description" content="أقوى منصة عربية لعمل السيرة الذاتية الاحترافية (ATS) لجميع الوظائف والمدارس والمنح والسفر لـ 24 دولة أولها ألبانيا، مع استوديو تعديل الصور، مصمم الإعلانات، ومساعد بروو الذكي.">
+    <meta property="og:title" content="سيرتي Pro VIP | منصتك الشاملة للـ CV، الصور، الإعلانات والـ AI">
+    <meta property="og:description" content="اعمل CV احترافي لأي وظيفة أو مدرسة أو سفر لألبانيا وأوروبا والخليج، وعدل صورك وصمم إعلانك بالذكاء الاصطناعي!">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #060913;
+            --bg-card: #0f172a;
+            --bg-card-2: #1e293b;
+            --border: rgba(255, 255, 255, 0.1);
+            --gold: #f59e0b;
+            --gold-light: #fde68a;
+            --emerald: #10b981;
+            --blue: #3b82f6;
+            --purple: #8b5cf6;
+            --rose: #f43f5e;
+            --text: #f8fafc;
+            --muted: #94a3b8;
+            --cv-accent: #1e3a8a;
+            --cv-accent-light: #eff6ff;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Cairo', 'Tajawal', sans-serif; }
+        body { background: var(--bg-dark); color: var(--text); min-height: 100vh; overflow-x: hidden; }
+
+        /* Scrollbar */
+        ::-webkit-scrollbar { width: 8px; height: 8px; }
+        ::-webkit-scrollbar-track { background: #0a0f1d; }
+        ::-webkit-scrollbar-thumb { background: #334155; border-radius: 99px; }
+        ::-webkit-scrollbar-thumb:hover { background: var(--gold); }
+
+        /* Top Viral Promo Bar */
+        .promo-bar {
+            background: linear-gradient(90deg, #b45309, #f59e0b, #10b981, #3b82f6);
+            background-size: 300% 300%;
+            animation: gradientMove 8s ease infinite;
+            color: #060913;
+            font-weight: 800;
+            font-size: 12.5px;
+            text-align: center;
+            padding: 7px 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+        @keyframes gradientMove {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Header & Main Page Navigation */
+        header {
+            background: rgba(15, 23, 42, 0.94);
+            backdrop-filter: blur(14px);
+            border-bottom: 1px solid var(--border);
+            padding: 12px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 14px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            flex-wrap: wrap;
+        }
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            cursor: pointer;
+            user-select: none;
+        }
+        .brand-badge {
+            background: linear-gradient(135deg, var(--gold), #d97706);
+            color: #060913;
+            padding: 6px 12px;
+            border-radius: 10px;
+            font-weight: 900;
+            font-size: 14px;
+            box-shadow: 0 4px 14px rgba(245, 158, 11, 0.35);
+        }
+        .brand-name { font-size: 19px; font-weight: 900; letter-spacing: -0.3px; }
+        .brand-name span { color: var(--gold); }
+
+        /* Page Switcher Nav Buttons (زرار تنقل بين الصفح) */
+        .main-nav {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+        .nav-page-btn {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--border);
+            color: #cbd5e1;
+            padding: 8px 14px;
+            border-radius: 10px;
+            font-size: 13px;
+            font-weight: 800;
+            cursor: pointer;
+            transition: all 0.2s;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .nav-page-btn:hover { background: rgba(255,255,255,0.12); color: #fff; transform: translateY(-1px); }
+        .nav-page-btn.active {
+            background: linear-gradient(135deg, var(--gold), #d97706);
+            color: #060913;
+            border-color: var(--gold);
+            box-shadow: 0 4px 16px rgba(245, 158, 11, 0.3);
+        }
+
+        .header-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+
+        /* Buttons */
+        .btn {
+            border: none;
+            border-radius: 10px;
+            padding: 9px 16px;
+            font-size: 13px;
+            font-weight: 800;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: all 0.2s;
+            text-decoration: none;
+        }
+        .btn-gold { background: linear-gradient(135deg, var(--gold), #d97706); color: #060913; box-shadow: 0 4px 15px rgba(245, 158, 11, 0.28); }
+        .btn-gold:hover { transform: translateY(-1px); filter: brightness(1.08); }
+        .btn-emerald { background: linear-gradient(135deg, #10b981, #059669); color: #fff; }
+        .btn-emerald:hover { transform: translateY(-1px); filter: brightness(1.08); }
+        .btn-blue { background: linear-gradient(135deg, #3b82f6, #2563eb); color: #fff; }
+        .btn-purple { background: linear-gradient(135deg, #8b5cf6, #6d28d9); color: #fff; }
+        .btn-outline { background: rgba(255,255,255,0.06); border: 1px solid var(--border); color: var(--text); }
+        .btn-outline:hover { background: rgba(255,255,255,0.12); }
+        .btn:disabled { opacity: 0.4; cursor: not-allowed; transform: none !important; }
+
+        /* Page Sections */
+        .page-view { display: none; }
+        .page-view.active { display: block; animation: fadeIn 0.25s ease; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+
+        /* Viral Hero Strip */
+        .viral-strip {
+            max-width: 1480px;
+            margin: 14px auto 0;
+            padding: 0 20px;
+        }
+        .viral-card {
+            background: linear-gradient(135deg, rgba(30, 58, 138, 0.35), rgba(15, 23, 42, 0.95), rgba(16, 185, 129, 0.15));
+            border: 1px solid rgba(245, 158, 11, 0.25);
+            border-radius: 16px;
+            padding: 14px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        /* Mobile Tabs for CV */
+        .mobile-tabs {
+            display: none;
+            background: var(--bg-card);
+            padding: 8px 16px;
+            gap: 8px;
+            border-bottom: 1px solid var(--border);
+        }
+        .tab-btn {
+            flex: 1;
+            padding: 10px;
+            border-radius: 10px;
+            border: 1px solid var(--border);
+            background: transparent;
+            color: var(--muted);
+            font-weight: 800;
+            font-size: 13px;
+            cursor: pointer;
+        }
+        .tab-btn.active { background: var(--gold); color: #060913; border-color: var(--gold); }
+
+        /* Split CV Layout */
+        .app-layout {
+            display: grid;
+            grid-template-columns: 520px 1fr;
+            gap: 22px;
+            max-width: 1480px;
+            margin: 16px auto 40px;
+            padding: 0 20px;
+            align-items: start;
+        }
+        @media (max-width: 1100px) {
+            .app-layout { grid-template-columns: 1fr; }
+            .mobile-tabs { display: flex; }
+            .hide-mobile { display: none !important; }
+            .show-mobile { display: block !important; }
+        }
+
+        .editor-col, .card-section {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 18px;
+        }
+        .card-section { margin-bottom: 16px; }
+        .card-section h3 {
+            font-size: 15px;
+            font-weight: 900;
+            color: var(--gold);
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+        }
+
+        /* Universal AI Box */
+        .ai-universal-box {
+            background: linear-gradient(135deg, rgba(139, 92, 246, 0.18), rgba(59, 130, 246, 0.14));
+            border: 1px solid rgba(139, 92, 246, 0.45);
+            border-radius: 14px;
+            padding: 14px;
+            margin-bottom: 14px;
+        }
+        .ai-box-title { font-size: 14.5px; font-weight: 900; color: #ddd6fe; margin-bottom: 4px; display: flex; align-items: center; justify-content: space-between; }
+        .ai-box-desc { font-size: 12px; color: #cbd5e1; margin-bottom: 10px; line-height: 1.5; }
+        .ai-input-row { display: flex; flex-direction: column; gap: 8px; }
+        .ai-custom-input, .ai-exp-select, .form-control, select.form-control {
+            width: 100%;
+            background: #070b14;
+            border: 1px solid var(--border);
+            color: #fff;
+            padding: 10px 12px;
+            border-radius: 10px;
+            font-size: 13px;
+            outline: none;
+            transition: border 0.2s;
+        }
+        .ai-custom-input:focus, .form-control:focus { border-color: var(--gold); }
+        .btn-ai-magic {
+            background: linear-gradient(135deg, #8b5cf6, #ec4899);
+            color: #fff;
+            border: none;
+            padding: 10px 14px;
+            border-radius: 10px;
+            font-weight: 900;
+            font-size: 13.5px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+        }
+        .btn-ai-magic:hover { filter: brightness(1.1); }
+
+        .job-preset-bar, .lang-preset-bar {
+            background: rgba(255,255,255,0.03);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 12px;
+            margin-bottom: 12px;
+        }
+        .job-preset-bar select, .lang-preset-bar select {
+            width: 100%;
+            margin-top: 6px;
+            background: #070b14;
+            color: #fff;
+            border: 1px solid var(--border);
+            padding: 9px 12px;
+            border-radius: 10px;
+            font-size: 13px;
+        }
+
+        .ats-bar {
+            background: rgba(16, 185, 129, 0.1);
+            border: 1px solid rgba(16, 185, 129, 0.3);
+            border-radius: 12px;
+            padding: 10px 14px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            margin-bottom: 14px;
+        }
+        .ats-score { font-size: 22px; font-weight: 900; color: var(--emerald); }
+
+        .page-nav-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            background: #070b14;
+            border: 1px solid var(--border);
+            padding: 8px 10px;
+            border-radius: 12px;
+            margin-bottom: 14px;
+        }
+        .page-indicator { font-size: 12px; font-weight: 800; color: var(--gold); text-align: center; }
+
+        .form-group { margin-bottom: 10px; }
+        .form-group label { display: block; font-size: 12px; font-weight: 700; color: #cbd5e1; margin-bottom: 4px; }
+        .form-row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+        @media (max-width: 600px) { .form-row-2 { grid-template-columns: 1fr; } }
+
+        .skill-bank { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+        .skill-chip {
+            background: rgba(255,255,255,0.06);
+            border: 1px solid var(--border);
+            color: #e2e8f0;
+            padding: 4px 10px;
+            border-radius: 99px;
+            font-size: 11.5px;
+            cursor: pointer;
+        }
+        .skill-chip:hover { border-color: var(--gold); color: var(--gold); }
+
+        /* Preview Column & Toolbar */
+        .preview-col { position: sticky; top: 82px; }
+        .preview-toolbar {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 10px 14px;
+            margin-bottom: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .pill-sm {
+            background: rgba(255,255,255,0.06);
+            border: 1px solid var(--border);
+            color: #cbd5e1;
+            padding: 6px 11px;
+            border-radius: 8px;
+            font-size: 12px;
+            font-weight: 800;
+            cursor: pointer;
+        }
+        .pill-sm.active { background: var(--gold); color: #060913; border-color: var(--gold); }
+        .color-palette { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+        .color-dot {
+            width: 22px; height: 22px; border-radius: 50%; cursor: pointer;
+            border: 2px solid rgba(255,255,255,0.25); transition: transform 0.15s;
+        }
+        .color-dot.active, .color-dot:hover { transform: scale(1.2); border-color: #fff; }
+
+        /* Large Comprehensive Resume Sheet (CV كبير واحترافي) */
+        .resume-sheet {
+            background: #ffffff;
+            color: #1e293b;
+            border-radius: 12px;
+            padding: 34px 38px;
+            min-height: 1120px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+            user-select: none;
+        }
+        body.unlocked .resume-sheet { user-select: text; }
+
+        .watermark-overlay {
+            position: absolute;
+            inset: 0;
+            z-index: 20;
+            pointer-events: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: repeating-linear-gradient(
+                -30deg,
+                rgba(15, 23, 42, 0.04),
+                rgba(15, 23, 42, 0.04) 40px,
+                rgba(245, 158, 11, 0.05) 40px,
+                rgba(245, 158, 11, 0.05) 80px
+            );
+        }
+        .watermark-text {
+            transform: rotate(-28deg);
+            font-size: 32px;
+            font-weight: 900;
+            color: rgba(185, 28, 28, 0.22);
+            border: 4px dashed rgba(185, 28, 28, 0.25);
+            padding: 14px 28px;
+            border-radius: 16px;
+            text-align: center;
+        }
+
+        /* CV Themes */
+        .cv-header { display: flex; justify-content: space-between; align-items: center; gap: 18px; border-bottom: 3px solid var(--cv-accent); padding-bottom: 16px; margin-bottom: 18px; }
+        .cv-photo-circle { width: 96px; height: 96px; border-radius: 14px; object-fit: cover; border: 3px solid var(--cv-accent); }
+        .cv-name { font-size: 27px; font-weight: 900; color: #0f172a; line-height: 1.2; }
+        .cv-title { font-size: 15.5px; font-weight: 800; color: var(--cv-accent); margin-top: 3px; }
+        .cv-contacts { display: flex; flex-wrap: wrap; gap: 10px; font-size: 11.5px; color: #475569; margin-top: 8px; }
+        .cv-section-title {
+            font-size: 14.5px;
+            font-weight: 900;
+            color: var(--cv-accent);
+            background: var(--cv-accent-light);
+            border-inline-start: 4px solid var(--cv-accent);
+            padding: 5px 12px;
+            border-radius: 6px;
+            margin: 14px 0 8px;
+            text-transform: uppercase;
+        }
+        .cv-item { margin-bottom: 10px; }
+        .cv-item-header { display: flex; justify-content: space-between; font-weight: 800; font-size: 13.5px; color: #0f172a; gap: 8px; }
+        .cv-item-sub { font-size: 12px; font-weight: 700; color: #475569; margin-bottom: 4px; }
+        .cv-item-desc { font-size: 12.2px; color: #334155; line-height: 1.65; }
+        .skills-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+        .skill-tag { background: var(--cv-accent-light); color: var(--cv-accent); border: 1px solid rgba(0,0,0,0.08); padding: 3px 10px; border-radius: 6px; font-size: 11.5px; font-weight: 700; }
+        .cv-travel-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px 14px; font-size: 12px; color: #334155; background: #f8fafc; padding: 10px 14px; border-radius: 8px; border: 1px solid #e2e8f0; }
+
+        /* Tech 2-Column Layout */
+        .theme-tech #cvContentRenderer { display: grid; grid-template-columns: 235px 1fr; gap: 22px; min-height: 1050px; }
+        .tech-sidebar { background: var(--cv-accent); color: #f8fafc; padding: 20px 16px; border-radius: 10px; display: flex; flex-direction: column; gap: 14px; }
+        .tech-sidebar h4 { font-size: 13px; border-bottom: 1px solid rgba(255,255,255,0.25); padding-bottom: 4px; margin-bottom: 6px; color: #fde68a; }
+        .tech-sidebar .contact-item { font-size: 11.5px; margin-bottom: 5px; word-break: break-word; }
+        .tech-sidebar .skill-tag { background: rgba(255,255,255,0.16); color: #fff; border-color: rgba(255,255,255,0.2); }
+        .theme-classic .cv-header { flex-direction: column; align-items: flex-start; border-bottom: 2px solid #0f172a; }
+        .theme-classic .cv-section-title { background: transparent; border-inline-start: none; border-bottom: 1.5px solid #0f172a; padding-inline-start: 0; border-radius: 0; }
+        .theme-classic .cv-photo-circle { display: none; }
+
+        /* Secondary Pages Container (Photo Studio, AI Model, Ad Designer) */
+        .studio-container { max-width: 1360px; margin: 20px auto 50px; padding: 0 20px; }
+        .studio-grid { display: grid; grid-template-columns: 410px 1fr; gap: 22px; align-items: start; }
+        @media (max-width: 980px) { .studio-grid { grid-template-columns: 1fr; } }
+        .canvas-stage {
+            background: #070b14;
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 460px;
+            position: relative;
+        }
+        .canvas-stage canvas {
+            max-width: 100%;
+            max-height: 540px;
+            border-radius: 10px;
+            box-shadow: 0 12px 35px rgba(0,0,0,0.6);
+        }
+
+        /* AI Chat Pro Page */
+        .ai-chat-box {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 20px;
+            max-width: 1050px;
+            margin: 0 auto;
+        }
+        .ai-messages {
+            background: #070b14;
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            height: 390px;
+            overflow-y: auto;
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-bottom: 14px;
+        }
+        .ai-msg { padding: 12px 16px; border-radius: 12px; max-width: 86%; font-size: 13.5px; line-height: 1.7; white-space: pre-wrap; }
+        .ai-msg.bot { background: #1e293b; color: #f8fafc; align-self: flex-start; border: 1px solid rgba(139,92,246,0.35); }
+        .ai-msg.user { background: linear-gradient(135deg, var(--gold), #d97706); color: #060913; font-weight: 700; align-self: flex-end; }
+
+        /* Modals */
+        .modal-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(2, 6, 23, 0.85);
+            backdrop-filter: blur(8px);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            z-index: 999;
+            padding: 16px;
+        }
+        .modal-overlay.active { display: flex; }
+        .modal-box {
+            background: var(--bg-card);
+            border: 1px solid rgba(245, 158, 11, 0.35);
+            border-radius: 20px;
+            max-width: 490px;
+            width: 100%;
+            padding: 24px;
+            text-align: center;
+            position: relative;
+            max-height: 92vh;
+            overflow-y: auto;
+        }
+        .close-modal {
+            position: absolute; top: 14px; left: 14px;
+            background: rgba(255,255,255,0.08); border: none; color: #fff;
+            width: 32px; height: 32px; border-radius: 50%; cursor: pointer; font-weight: 900;
+        }
+        .price-tag { font-size: 28px; font-weight: 900; color: var(--gold); }
+        .price-strike { text-decoration: line-through; color: var(--muted); font-size: 14px; }
+        .pay-card {
+            background: rgba(239, 68, 68, 0.08);
+            border: 1px solid rgba(239, 68, 68, 0.35);
+            border-radius: 14px;
+            padding: 14px;
+            margin: 12px 0;
+        }
+        .pay-number-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            background: #070b14;
+            border: 1.5px solid var(--gold);
+            color: var(--gold);
+            font-size: 20px;
+            font-weight: 900;
+            padding: 10px 20px;
+            border-radius: 12px;
+            cursor: pointer;
+            margin: 8px 0;
+            text-decoration: none;
+            width: 100%;
+        }
+        .pay-number-btn:hover { background: rgba(245, 158, 11, 0.12); }
+        .unlock-input {
+            width: 100%;
+            background: #070b14;
+            border: 1.5px solid var(--gold);
+            color: var(--gold);
+            font-size: 20px;
+            font-weight: 900;
+            text-align: center;
+            letter-spacing: 3px;
+            padding: 11px;
+            border-radius: 12px;
+            margin-top: 8px;
+            text-transform: uppercase;
+        }
+
+        /* Admin Dashboard */
+        .admin-dashboard-wrap { display: none; max-width: 1200px; margin: 24px auto; padding: 0 20px; }
+        .admin-header-box {
+            background: var(--bg-card); border: 1px solid var(--gold); border-radius: 16px;
+            padding: 18px 22px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 20px;
+        }
+        .admin-metrics-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; margin-bottom: 20px; }
+        .admin-metric-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px; padding: 16px; }
+        .admin-metric-val { font-size: 26px; font-weight: 900; color: #fff; margin: 6px 0; }
+        .code-pill { background: #070b14; border: 1px dashed var(--gold); color: var(--gold); font-family: monospace; font-size: 22px; font-weight: 900; padding: 8px 18px; border-radius: 10px; }
+
+        /* Toast */
+        .toast {
+            position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%) translateY(90px);
+            background: #0f172a; border: 1px solid var(--gold); color: #fff;
+            padding: 11px 22px; border-radius: 99px; font-weight: 800; font-size: 13.5px;
+            z-index: 9999; transition: transform 0.3s ease; box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+        }
+        .toast.show { transform: translateX(-50%) translateY(0); }
+
+        /* Strict Print Protection: NEVER print CV unless owner unlocked it! */
+        .print-locked-notice { display: none; }
+        @media print {
+            body { background: #fff !important; }
+            .promo-bar, header, .viral-strip, .mobile-tabs, .editor-col, .preview-toolbar, .modal-overlay, .admin-dashboard-wrap, .toast, #page-photo, #page-ai, #page-ads {
+                display: none !important;
+            }
+            body:not(.unlocked) .resume-sheet { display: none !important; }
+            body:not(.unlocked) .print-locked-notice {
+                display: block !important;
+                padding: 60px;
+                text-align: center;
+                font-size: 24px;
+                font-weight: 900;
+                color: #b91c1c;
+            }
+            body.unlocked .app-layout { display: block !important; margin: 0 !important; padding: 0 !important; }
+            body.unlocked .preview-col { position: static !important; }
+            body.unlocked .resume-sheet { box-shadow: none !important; border-radius: 0 !important; padding: 18px !important; }
+            body.unlocked .watermark-overlay { display: none !important; }
+        }
+    </style>
+</head>
+<body oncontextmenu="return checkContextMenu(event)">
+
+<!-- Print Lock Notice -->
+<div class="print-locked-notice">
+    🔒 عذراً! هذا الملف محمي ولا يمكن طباعته أو تحميله إلا بعد التفعيل من المالك عبر فودافون كاش (01554451059).
+</div>
+
+<!-- Top Viral Bar -->
+<div class="promo-bar">
+    <span>🔥 منصة سيرتي Pro VIP — صانع CV عالمي (24 دولة ولغة أولهم ألبانيا 🇦🇱)</span>
+    <span>•</span>
+    <span>🎨 تعديل الصور: 20 ج (50 ج/شهر)</span>
+    <span>•</span>
+    <span>🤖 بروو (Proo): 50 ج/شهر</span>
+    <span>•</span>
+    <span>📢 تصميم إعلانات: 75 ج/شهر أو 250 ج/4 شهور</span>
+    <span>•</span>
+    <a href="https://wa.me/201554451059?text=السلام عليكم، أستفسر عن خدمات موقع سيرتي Pro VIP" target="_blank" style="color:#060913; text-decoration:underline;">💬 واتساب: 01554451059</a>
+</div>
+
+<!-- Header & Page Switcher -->
+<header>
+    <div class="brand" onclick="handleSecretAdminTap()" title="سيرتي Pro VIP">
+        <div class="brand-badge">⚡ سيرتي VIP</div>
+        <div class="brand-name">Seerati <span>Pro</span></div>
+    </div>
+
+    <nav class="main-nav" aria-label="تنقل الصفحات">
+        <button class="nav-page-btn active" onclick="switchMainPage('cv', this)">📄 صانع الـ CV</button>
+        <button class="nav-page-btn" onclick="switchMainPage('photo', this)">🎨 تعديل الصور (20 ج)</button>
+        <button class="nav-page-btn" onclick="switchMainPage('ai', this)">🤖 بروو Proo (50 ج/شهر)</button>
+        <button class="nav-page-btn" onclick="switchMainPage('ads', this)">📢 تصميم إعلانات (75 ج/شهر)</button>
+    </nav>
+
+    <div class="header-actions">
+        <button class="btn btn-outline" onclick="shareWebsite()" title="شارك الموقع">🚀 شارك الموقع</button>
+        <a href="https://wa.me/201554451059?text=السلام عليكم، محتاج تفعيل خدمة من موقع سيرتي Pro VIP" target="_blank" class="btn btn-emerald">💬 واتساب المالك</a>
+        <button class="btn btn-gold" onclick="openPaymentModal('CV', 50, 'تحميل السيرة الذاتية الاحترافية (بدون علامة مائية)')">⚡ تفعيل وتحميل الـ CV</button>
+    </div>
+</header>
+
+<!-- ==================== PAGE 1: CV BUILDER ==================== -->
+<section id="page-cv" class="page-view active">
+    <div class="viral-strip">
+        <div class="viral-card">
+            <div>
+                <div style="font-weight:900; font-size:15px; color:var(--gold);">🌍 اعمل سيرة ذاتية لأي حاجة في الدنيا: وظائف، مدارس، جامعات، منح، سفر وهجرة!</div>
+                <div style="font-size:12.5px; color:#cbd5e1; margin-top:2px;">يدعم أكثر من 24 لغة ودولة مشهورة للسفر (أولهم ألبانيا 🇦🇱، ألمانيا، إيطاليا، الخليج، أمريكا...) — التنزيل مقفول حتى تفعيل المالك.</div>
+            </div>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+                <button class="btn btn-purple" onclick="switchMainPage('ai', document.querySelectorAll('.nav-page-btn')[2])">🤖 جرب مساعد بروو</button>
+                <button class="btn btn-blue" onclick="switchMainPage('photo', document.querySelectorAll('.nav-page-btn')[1])">📸 عدل صورتك بـ 20 ج</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="mobile-tabs">
+        <button class="tab-btn active" onclick="switchMobileTab('editor', this)">✏️ كتابة وتعديل البيانات</button>
+        <button class="tab-btn" onclick="switchMobileTab('preview', this)">👁️ معاينة الـ CV الكبير</button>
+    </div>
+
+    <main class="app-layout" id="mainAppLayout">
+        <!-- Editor Column -->
+        <div class="editor-col" id="editorCol">
+            <!-- Universal AI Auto-Writer -->
+            <div class="ai-universal-box">
+                <div class="ai-box-title">
+                    <span>🪄 صانع الـ CV السحري لأي حاجة في الدنيا</span>
+                    <span style="font-size:11px; background:rgba(255,255,255,0.12); padding:2px 8px; border-radius:99px;">شغل • مدارس • سفر</span>
+                </div>
+                <div class="ai-box-desc">
+                    اكتب أي حاجة في بالك (طالب ثانوي، تقديم مدرسة دولية، منحة دراسية، مبرمج، نجار، شيف، سائق، دكتور، محاسب...) واضغط صياغة فوراً!
+                </div>
+                <div class="ai-input-row">
+                    <input type="text" id="aiCustomPromptInput" class="ai-custom-input" placeholder="اكتب الوظيفة أو المدرسة أو المنحة أو المجال هنا...">
+                    <div class="form-row-2">
+                        <select id="aiCategoryType" class="ai-exp-select">
+                            <option value="job">💼 وظيفة / عمل حر</option>
+                            <option value="school">🏫 مدرسة / طالب / منحة دراسية</option>
+                            <option value="travel">✈️ سفر وهجرة (ألبانيا / أوروبا)</option>
+                            <option value="craft">🛠️ حرفة / فني / صنايعي</option>
+                        </select>
+                        <select id="aiExpLevel" class="ai-exp-select">
+                            <option value="entry">مبتدئ / طالب / خريج</option>
+                            <option value="mid" selected>متوسط الخبرة (2-5 سنوات)</option>
+                            <option value="senior">خبير / مدير (+6 سنوات)</option>
+                        </select>
+                    </div>
+                    <button class="btn-ai-magic" onclick="triggerUniversalAI()">✨ صياغة كامل الـ CV بالذكاء الاصطناعي</button>
+                </div>
+            </div>
+
+            <!-- 24+ Travel & Global Languages Selector (Albania First!) -->
+            <div class="lang-preset-bar">
+                <label style="font-size:13px; font-weight:800; color:#f8fafc; display:flex; justify-content:space-between;">
+                    <span>🌍 لغة الـ CV (24 لغة لدول السفر المشهورة):</span>
+                    <span style="color:var(--emerald); font-size:11.5px;">أولهم ألبانيا 🇦🇱</span>
+                </label>
+                <select id="cvLanguageSelect" onchange="renderCV()">
+                    <option value="sq">🇦🇱 الألبانية - ألبانيا (Shqip - Albania)</option>
+                    <option value="ar" selected>🇸🇦 العربية - مصر والخليج (Arabic)</option>
+                    <option value="en">🇬🇧 الإنجليزية - عالمي/بريطانيا/أمريكا (English)</option>
+                    <option value="de">🇩🇪 الألمانية - ألمانيا والنمسا (Deutsch)</option>
+                    <option value="it">🇮🇹 الإيطالية - إيطاليا (Italiano)</option>
+                    <option value="fr">🇫🇷 الفرنسية - فرنسا وكندا (Français)</option>
+                    <option value="es">🇪🇸 الإسبانية - إسبانيا (Español)</option>
+                    <option value="pt">🇵🇹 البرتغالية - البرتغال والبرازيل (Português)</option>
+                    <option value="tr">🇹🇷 التركية - تركيا (Türkçe)</option>
+                    <option value="el">🇬🇷 اليونانية - اليونان (Ελληνικά)</option>
+                    <option value="ru">🇷🇺 الروسية - روسيا (Русский)</option>
+                    <option value="nl">🇳🇱 الهولندية - هولندا (Nederlands)</option>
+                    <option value="pl">🇵🇱 البولندية - بولندا (Polski)</option>
+                    <option value="ro">🇷🇴 الرومانية - رومانيا (Română)</option>
+                    <option value="sv">🇸🇪 السويدية - السويد (Svenska)</option>
+                    <option value="no">🇳🇴 النرويجية - النرويج (Norsk)</option>
+                    <option value="cs">🇨🇿 التشيكية - التشيك (Čeština)</option>
+                    <option value="hu">🇭🇺 المجرية - المجر (Magyar)</option>
+                    <option value="hr">🇭🇷 الكرواتية - كرواتيا (Hrvatski)</option>
+                    <option value="mt">🇲🇹 المالطية - مالطا (Malti)</option>
+                    <option value="zh">🇨🇳 الصينية - الصين (中文)</option>
+                    <option value="ja">🇯🇵 اليابانية - اليابان (日本語)</option>
+                    <option value="ko">🇰🇷 الكورية - كوريا الجنوبية (한국어)</option>
+                    <option value="hi">🇮🇳 الهندية - الهند (हिन्दी)</option>
+                </select>
+            </div>
+
+            <!-- Comprehensive World Job & School Catalog -->
+            <div class="job-preset-bar">
+                <label style="font-size:13px; font-weight:800; color:#f8fafc; display:flex; justify-content:space-between;">
+                    <span>🎯 اختر من كل الشغلانات والمدارس في الدنيا:</span>
+                    <span style="color:var(--gold); font-size:11.5px;">شامل 100%</span>
+                </label>
+                <select id="jobPresetSelect" onchange="applyJobPreset()">
+                    <option value="custom">✍️ اكتب أي حاجة فوق أو اختر من القائمة...</option>
+                    <optgroup label="🏫 المدارس، الطلاب، والمنح الدراسية (Schools & Academic)">
+                        <option value="طالب متفوق للتقديم في مدرسة دولية / STEM">طالب للتقديم في مدرسة دولية / STEM</option>
+                        <option value="طالب جامعي للتقديم على منحة دراسية بالخارج">تقديم على منحة دراسية بالخارج (Scholarship)</option>
+                        <option value="خريج ثانوية عامة للتقديم بالجامعات">خريج ثانوية للتقديم بالجامعات</option>
+                        <option value="باحث ماجستير ودكتوراه">باحث دراسات عليا (ماجستير / دكتوراه)</option>
+                        <option value="معلم لغة عربية وقرآن كريم">معلم لغة عربية وقرآن كريم</option>
+                        <option value="معلم لغة إنجليزية ورياضيات">معلم لغة إنجليزية / رياضيات / علوم</option>
+                        <option value="معلمة رياض أطفال وتأسيس">معلمة رياض أطفال وتأسيس (KG)</option>
+                    </optgroup>
+                    <optgroup label="✈️ وظائف السفر للخارج (ألبانيا وأوروبا والخليج)">
+                        <option value="عامل وفني بناء وتشطيبات للسفر لألبانيا وأوروبا">فني بناء وتشطيبات (سفر ألبانيا وأوروبا)</option>
+                        <option value="شيف وطباخ ومساعد مطبخ فندقي">شيف وطباخ ومساعد مطبخ (فنادق ومطاعم)</option>
+                        <option value="سائق رخصة مهنية وتوصيل دولي">سائق رخصة مهنية وتوصيل (أوروبا والخليج)</option>
+                        <option value="عامل زراعي وتعبئة وتغليف">عامل زراعي ومزارع وتغليف</option>
+                        <option value="فني لحام معادن وحداد مسلح">فني لحام معادن وحداد مسلح</option>
+                        <option value="موظف استقبال وضيافة فندقية">موظف استقبال وضيافة فندقية</option>
+                    </optgroup>
+                    <optgroup label="💻 البرمجة، الذكاء الاصطناعي، والتقنية">
+                        <option value="مهندس برمجيات Full Stack" selected>مهندس برمجيات وتطبيقات (Full Stack)</option>
+                        <option value="مطور تطبيقات موبايل Flutter/React">مطور تطبيقات موبايل</option>
+                        <option value="أخصائي أمن سيبراني وشبكات">أخصائي أمن سيبراني وشبكات</option>
+                        <option value="محلل بيانات وذكاء اصطناعي">محلل بيانات وذكاء اصطناعي</option>
+                        <option value="مصمم جرافيك ومونتير فيديو">مصمم جرافيك ومونتير فيديو</option>
+                    </optgroup>
+                    <optgroup label="🏗️ الهندسة، المقاولات، والفنيين">
+                        <option value="مهندس مدني ومعماري موقع">مهندس مدني ومعماري موقع</option>
+                        <option value="مهندس كهرباء وميكانيكا تكييف">مهندس كهرباء وميكانيكا وتكييف</option>
+                        <option value="فني تكييف وتبريد وصيانة">فني تكييف وتبريد وصيانة</option>
+                        <option value="فني كهربائي منازل ولوحات">فني كهربائي منازل ولوحات</option>
+                        <option value="فني سباكة ونجارة وألمنيوم">فني سباكة / نجارة / ألمنيوم</option>
+                        <option value="ميكانيكي سيارات وفحص كمبيوتر">ميكانيكي سيارات وفحص كمبيوتر</option>
+                    </optgroup>
+                    <optgroup label="💼 المحاسبة، الإدارة، والمبيعات">
+                        <option value="محاسب عام ومالي ERP">محاسب عام ومالي (ERP)</option>
+                        <option value="مسؤول مبيعات وعقارات وتسويق">مسؤول مبيعات وتسويق وعقارات</option>
+                        <option value="أخصائي موارد بشرية HR وسكرتارية">أخصائي موارد بشرية وسكرتارية</option>
+                        <option value="موظف كاشير وخدمة عملاء وكول سنتر">كاشير / خدمة عملاء / كول سنتر</option>
+                        <option value="محامي ومستشار قانوني">محامي ومستشار قانوني</option>
+                    </optgroup>
+                    <optgroup label="🩺 الطب، الصيدلة، والرياضة">
+                        <option value="طبيب عام / أسنان / صيدلي">طبيب عام / أسنان / صيدلي</option>
+                        <option value="أخصائي تمريض ورعاية طبية">أخصائي تمريض ورعاية طبية</option>
+                        <option value="مدرب لياقة بدنية وكابتن جيم">مدرب لياقة بدنية وكابتن جيم</option>
+                        <option value="لاعب كرة قدم / رياضي محترف">رياضي / لاعب كرة قدم لتقديم الأندية</option>
+                        <option value="أمين مخازن وأفراد أمن وحراسة">أمين مخازن / فرد أمن وحراسة</option>
+                    </optgroup>
+                </select>
+            </div>
+
+            <!-- ATS Score -->
+            <div class="ats-bar">
+                <div>
+                    <div style="font-size:13px; font-weight:800; color:#f8fafc;">🎯 مؤشر القبول العالمي (ATS & Europass)</div>
+                    <div style="font-size:11.5px; color:var(--muted);">متوافق مع أنظمة التوظيف والمدارس والسفارات</div>
+                </div>
+                <div class="ats-score">99%</div>
+            </div>
+
+            <!-- 3-Page Editor Switcher -->
+            <div class="page-nav-bar">
+                <button class="btn btn-outline" id="prevPageBtn" onclick="changeEditorPage(-1)" disabled style="padding:7px 12px; font-size:12px;">⬅️ السابق</button>
+                <span class="page-indicator" id="pageIndicatorText">صفحة 1 من 3 (البيانات والسفر)</span>
+                <button class="btn btn-gold" id="nextPageBtn" onclick="changeEditorPage(1)" style="padding:7px 12px; font-size:12px;">التالي ➡️</button>
+            </div>
+
+            <!-- Editor Page 1: Personal + Travel Info -->
+            <div id="editorPage1">
+                <div class="card-section">
+                    <h3><span>👤 البيانات الشخصية والسفر</span></h3>
+                    <div style="display:flex; gap:10px; align-items:center; margin-bottom:10px; flex-wrap:wrap;">
+                        <input type="file" id="photoFileInput" accept="image/*" style="display:none;" onchange="handlePhotoUpload(event)">
+                        <button type="button" class="btn btn-outline" onclick="document.getElementById('photoFileInput').click()">📸 إضافة صورة شخصية</button>
+                        <button type="button" id="removePhotoBtn" class="btn btn-outline" style="display:none; color:#ef4444;" onclick="removePhoto()">✕ حذف الصورة</button>
+                    </div>
+                    <div class="form-row-2">
+                        <div class="form-group"><label>الاسم الكامل</label><input type="text" id="inName" class="form-control" value="أحمد محمد إبراهيم" oninput="renderCV()"></div>
+                        <div class="form-group"><label>المسمى / الهدف (وظيفة / طالب / سفر)</label><input type="text" id="inTitle" class="form-control" value="مهندس برمجيات | Full Stack Developer" oninput="renderCV()"></div>
+                    </div>
+                    <div class="form-row-2">
+                        <div class="form-group"><label>البريد الإلكتروني</label><input type="email" id="inEmail" class="form-control" value="ahmed.pro@example.com" oninput="renderCV()"></div>
+                        <div class="form-group"><label>رقم الهاتف / واتساب</label><input type="tel" id="inPhone" class="form-control" value="+20 155 445 1059" oninput="renderCV()"></div>
+                    </div>
+                    <div class="form-row-2">
+                        <div class="form-group"><label>العنوان / الدولة المستهدفة</label><input type="text" id="inLocation" class="form-control" value="القاهرة، مصر (جاهز للسفر فوراً)" oninput="renderCV()"></div>
+                        <div class="form-group"><label>تاريخ الميلاد / الجنسية</label><input type="text" id="inBirthNat" class="form-control" value="15/05/1998 | مصري" oninput="renderCV()"></div>
+                    </div>
+                    <div class="form-row-2">
+                        <div class="form-group"><label>جواز السفر / رخصة القيادة</label><input type="text" id="inPassport" class="form-control" value="جواز سفر ساري | رخصة قيادة" oninput="renderCV()"></div>
+                        <div class="form-group"><label>لينكد إن / بورتفوليو</label><input type="text" id="inLinkedin" class="form-control" value="linkedin.com/in/ahmed-pro" oninput="renderCV()"></div>
+                    </div>
+                    <div class="form-group">
+                        <label style="display:flex; justify-content:space-between;">
+                            <span>النبذة الاحترافية / الهدف</span>
+                            <span style="color:var(--gold); cursor:pointer;" onclick="aiEnhanceSummary()">✨ تحسين تلقائي</span>
+                        </label>
+                        <textarea id="inSummary" class="form-control" rows="3" oninput="renderCV()">متخصص ومطور حلول برمجية ذو سجل إنجازات متميز في تصميم وتطوير الأنظمة الحديثة، متقن لمعايير الجودة العالمية وقادر على قيادة المشروعات وتحقيق نتائج قياسية.</textarea>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Editor Page 2: Experiences + Projects -->
+            <div id="editorPage2" style="display:none;">
+                <div class="card-section">
+                    <h3><span>💼 الخبرة الأولى / النشاط الرئيسي</span></h3>
+                    <div class="form-row-2">
+                        <div class="form-group"><label>المسمى / الدور</label><input type="text" id="inExpRole" class="form-control" value="مطور برمجيات أول (Senior Developer)" oninput="renderCV()"></div>
+                        <div class="form-group"><label>الشركة / المدرسة / الجهة</label><input type="text" id="inExpCompany" class="form-control" value="شركة الحلول الرقمية الذكية" oninput="renderCV()"></div>
+                    </div>
+                    <div class="form-row-2">
+                        <div class="form-group"><label>الفترة الزمنية</label><input type="text" id="inExpPeriod" class="form-control" value="2022 - حتى الآن" oninput="renderCV()"></div>
+                        <div class="form-group"><label>المدينة / الدولة</label><input type="text" id="inExpCity" class="form-control" value="القاهرة / عن بعد" oninput="renderCV()"></div>
+                    </div>
+                    <div class="form-group">
+                        <label>أبرز الإنجازات والمهام</label>
+                        <textarea id="inExpDesc" class="form-control" rows="3" oninput="renderCV()">• تطوير وإدارة منصات رقمية تخدم أكثر من 150,000 مستخدم بنسبة استقرار 99.9%.
+• تحسين سرعة الأداء وخفض التكاليف التشغيلية بنسبة 35%.
+• تدريب فريق مكون من 8 أفراد ورفع إنتاجية العمل الجماعي.</textarea>
+                    </div>
+                </div>
+
+                <div class="card-section">
+                    <h3><span>📌 الخبرة الثانية والمشاريع (لتكبير الـ CV)</span></h3>
+                    <div class="form-row-2">
+                        <div class="form-group"><label>الخبرة الثانية (المسمى)</label><input type="text" id="inExp2Role" class="form-control" value="مطور ومصمم أنظمة (متدرب / عمل حر)" oninput="renderCV()"></div>
+                        <div class="form-group"><label>الجهة والفترة</label><input type="text" id="inExp2Company" class="form-control" value="مشاريع مستقلة | 2020 - 2022" oninput="renderCV()"></div>
+                    </div>
+                    <div class="form-group">
+                        <label>تفاصيل الخبرة الثانية</label>
+                        <textarea id="inExp2Desc" class="form-control" rows="2" oninput="renderCV()">• تنفيذ أكثر من 25 مشروعاً ناجحاً لعملاء في مصر والخليج وأوروبا بدقة والتزام كامل بالمواعيد.</textarea>
+                    </div>
+                    <div class="form-group">
+                        <label>أبرز المشاريع والأعمال والإنجازات</label>
+                        <textarea id="inProjects" class="form-control" rows="2" oninput="renderCV()">• مشروع منصة إدارة ذكية متكاملة | مشروع تطوير وتأهيل أنظمة العمل الحديثة.</textarea>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Editor Page 3: Education, Skills, Certs, Languages, Volunteer -->
+            <div id="editorPage3" style="display:none;">
+                <div class="card-section">
+                    <h3><span>🎓 التعليم، المهارات، والشهادات</span></h3>
+                    <div class="form-group"><label>المؤهل الدراسي / المدرسة / الجامعة</label><input type="text" id="inEduDegree" class="form-control" value="بكالوريوس هندسة الحاسبات ونظم المعلومات" oninput="renderCV()"></div>
+                    <div class="form-row-2">
+                        <div class="form-group"><label>اسم الجامعة / المدرسة</label><input type="text" id="inEduSchool" class="form-control" value="جامعة القاهرة" oninput="renderCV()"></div>
+                        <div class="form-group"><label>سنة التخرج والتقدير</label><input type="text" id="inEduYear" class="form-control" value="2021 (جيد جداً مع مرتبة الشرف)" oninput="renderCV()"></div>
+                    </div>
+                    <div class="form-group">
+                        <label>المهارات (افصل بفاصلة ,)</label>
+                        <input type="text" id="inSkills" class="form-control" value="إدارة المشروعات, التواصل الفعال, العمل تحت الضغط, إتقان الحاسب الآلي, حل المشكلات, القيادة" oninput="renderCV()">
+                        <div class="skill-bank">
+                            <span class="skill-chip" onclick="addSkillToInput('الالتزام بالمواعيد')">+ الالتزام بالمواعيد</span>
+                            <span class="skill-chip" onclick="addSkillToInput('العمل الجماعي')">+ العمل الجماعي</span>
+                            <span class="skill-chip" onclick="addSkillToInput('اللغة الإنجليزية')">+ اللغة الإنجليزية</span>
+                            <span class="skill-chip" onclick="addSkillToInput('Microsoft Office')">+ Microsoft Office</span>
+                            <span class="skill-chip" onclick="addSkillToInput('خدمة العملاء')">+ خدمة العملاء</span>
+                        </div>
+                    </div>
+                    <div class="form-group"><label>الشهادات والدورات والجوائز</label><input type="text" id="inCerts" class="form-control" value="شهادة إدارة المشروعات PMP | شهادة لغة إنجليزية معتمدة" oninput="renderCV()"></div>
+                    <div class="form-group"><label>اللغات التي تتقنها</label><input type="text" id="inLangs" class="form-control" value="العربية (اللغة الأم) | الإنجليزية (ممتاز) | الألبانية / الألمانية (أساسي)" oninput="renderCV()"></div>
+                    <div class="form-group"><label>الأنشطة التطوعية والهوايات</label><input type="text" id="inVolunteer" class="form-control" value="التطوع في المبادرات المجتمعية والتدريب | القراءة والرياضة" oninput="renderCV()"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Preview Column -->
+        <div class="preview-col" id="previewCol">
+            <div class="preview-toolbar">
+                <div style="display:flex; gap:6px; flex-wrap:wrap;">
+                    <button class="pill-sm active" onclick="switchTheme('gulf', this)">👑 التصميم الملكي</button>
+                    <button class="pill-sm" onclick="switchTheme('tech', this)">💻 تقني عمودين</button>
+                    <button class="pill-sm" onclick="switchTheme('classic', this)">📜 هارفارد ATS</button>
+                </div>
+
+                <!-- 14+ Colors + Custom Color Picker -->
+                <div class="color-palette" title="اختر لون السيرة الذاتية">
+                    <span style="font-size:11px; color:var(--muted); font-weight:800;">الألوان:</span>
+                    <span class="color-dot active" style="background:#1e3a8a;" onclick="switchAccentColor('#1e3a8a','#eff6ff',this)" title="كحلي ملكي"></span>
+                    <span class="color-dot" style="background:#059669;" onclick="switchAccentColor('#059669','#ecfdf5',this)" title="زمردي"></span>
+                    <span class="color-dot" style="background:#991b1b;" onclick="switchAccentColor('#991b1b','#fef2f2',this)" title="عنابي"></span>
+                    <span class="color-dot" style="background:#6366f1;" onclick="switchAccentColor('#6366f1','#eef2ff',this)" title="بنفسجي"></span>
+                    <span class="color-dot" style="background:#0f766e;" onclick="switchAccentColor('#0f766e','#f0fdfa',this)" title="تيل فاخر"></span>
+                    <span class="color-dot" style="background:#b45309;" onclick="switchAccentColor('#b45309','#fffbeb',this)" title="ذهبي برونزي"></span>
+                    <span class="color-dot" style="background:#be185d;" onclick="switchAccentColor('#be185d','#fdf2f8',this)" title="وردي غامق"></span>
+                    <span class="color-dot" style="background:#0284c7;" onclick="switchAccentColor('#0284c7','#f0f9ff',this)" title="أزرق سماوي"></span>
+                    <span class="color-dot" style="background:#15803d;" onclick="switchAccentColor('#15803d','#f0fdf4',this)" title="أخضر غابات"></span>
+                    <span class="color-dot" style="background:#7c2d12;" onclick="switchAccentColor('#7c2d12','#fff7ed',this)" title="بني كلاسيك"></span>
+                    <span class="color-dot" style="background:#4c1d95;" onclick="switchAccentColor('#4c1d95','#f5f3ff',this)" title="أرجواني ملكي"></span>
+                    <span class="color-dot" style="background:#000000;" onclick="switchAccentColor('#000000','#f8fafc',this)" title="أسود فخم"></span>
+                    <span class="color-dot" style="background:#1e293b;" onclick="switchAccentColor('#1e293b','#f1f5f9',this)" title="فحمي رسمي"></span>
+                    <input type="color" value="#1e3a8a" onchange="switchAccentColor(this.value, '#f8fafc', this)" title="اختر أي لون على مزاجك" style="width:26px; height:26px; border:none; border-radius:50%; cursor:pointer; background:none;">
+                </div>
+
+                <button class="btn btn-gold" onclick="openPaymentModal('CV', 50, 'تفعيل وتحميل الـ CV الكبير (بدون علامة مائية)')">🔒 تحميل الـ CV (يتطلب تفعيل المالك)</button>
+            </div>
+
+            <div class="resume-sheet theme-gulf" id="resumeCanvas">
+                <div class="watermark-overlay" id="watermark">
+                    <div class="watermark-text">
+                        معاينة محمية - سيرتي Pro VIP<br>
+                        <span style="font-size:16px;">ممنوع التحميل قبل تفعيل المالك (01554451059)</span>
+                    </div>
+                </div>
+                <div id="cvContentRenderer"></div>
+            </div>
+        </div>
+    </main>
+</section>
+
+<!-- ==================== PAGE 2: PHOTO STUDIO (20 EGP / 50 EGP MONTH) ==================== -->
+<section id="page-photo" class="page-view">
+    <div class="studio-container">
+        <div class="viral-card" style="margin-bottom:20px;">
+            <div>
+                <h2 style="font-size:20px; font-weight:900; color:var(--gold);">🎨 استوديو تعديل وتصميم الصور الاحترافي</h2>
+                <p style="font-size:13px; color:#cbd5e1; margin-top:4px;">عدل صورك الشخصية، صور الـ CV، صور الباسبور، وصور منتجاتك بجودة استوديو!
+                    <b style="color:var(--emerald);">تعديل الصورة الواحدة: 20 جنيه بس</b> |
+                    <b style="color:var(--gold);">اشتراك مفتوح طول الشهر: 50 جنيه فقط</b>
+                </p>
+            </div>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+                <button class="btn btn-emerald" onclick="openPaymentModal('PH', 20, 'تفعيل تحميل الصورة المعدلة (20 جنيه بس)')">⬇️ تحميل الصورة (20 ج)</button>
+                <button class="btn btn-gold" onclick="openPaymentModal('PM', 50, 'اشتراك تعديل الصور المفتوح طول الشهر (50 ج/شهر)')">👑 اشتراك الشهر كله (50 ج)</button>
+            </div>
+        </div>
+
+        <div class="studio-grid">
+            <div class="card-section">
+                <h3><span>✨ استوديو تعديل الصور الاحترافي (Proo Studio)</span></h3>
+                <input type="file" id="studioPhotoInput" accept="image/*" style="display:none;" onchange="loadStudioPhoto(event)">
+                <div style="display:flex; gap:8px; margin-bottom:14px;">
+                    <button class="btn btn-blue" style="flex:1; justify-content:center;" onclick="document.getElementById('studioPhotoInput').click()">📁 ارفع صورة</button>
+                    <button class="btn btn-outline" style="justify-content:center;" onmousedown="showOriginalPhoto(true)" onmouseup="showOriginalPhoto(false)" ontouchstart="showOriginalPhoto(true)" ontouchend="showOriginalPhoto(false)">👁️ قبل/بعد</button>
+                </div>
+
+                <div style="font-size:12px; font-weight:800; color:var(--gold); margin-bottom:8px;">✨ فلاتر احترافية بضغطة واحدة:</div>
+                <div style="display:flex; flex-wrap:wrap; gap:6px; margin-bottom:14px;">
+                    <button class="pill-sm" onclick="applyPhotoPreset('normal')">أصلي</button>
+                    <button class="pill-sm" onclick="applyPhotoPreset('vivid')">حيوي HDR</button>
+                    <button class="pill-sm" onclick="applyPhotoPreset('vivid_warm')">دافئ ذهبي</button>
+                    <button class="pill-sm" onclick="applyPhotoPreset('vivid_cool')">بارد نقي</button>
+                    <button class="pill-sm" onclick="applyPhotoPreset('dramatic')">درامي فخم</button>
+                    <button class="pill-sm" onclick="applyPhotoPreset('mono')">أبيض وأسود</button>
+                    <button class="pill-sm" onclick="applyPhotoPreset('noir')">نوار سينمائي</button>
+                    <button class="pill-sm" onclick="applyPhotoPreset('passport')">صورة رسمية للـ CV</button>
+                </div>
+
+                <div class="form-group"><label>📐 القص والأبعاد (Crop)</label>
+                    <select id="selPhotoCrop" class="form-control" onchange="renderStudioPhoto()">
+                        <option value="orig">الأبعاد الأصلية</option>
+                        <option value="1:1">مربع 1:1 (بروفايل / إنستجرام)</option>
+                        <option value="3:4">بورتريه 3:4 (احترافي)</option>
+                        <option value="4:6">مقاس باسبور / CV (4×6)</option>
+                    </select>
+                </div>
+                <div class="form-group"><label>☀️ الإضاءة والتعرض: <span id="valBright">100%</span></label><input type="range" id="rngBright" min="50" max="170" value="100" style="width:100%;" oninput="renderStudioPhoto()"></div>
+                <div class="form-group"><label>🌗 التباين والوضوح: <span id="valContrast">100%</span></label><input type="range" id="rngContrast" min="50" max="180" value="100" style="width:100%;" oninput="renderStudioPhoto()"></div>
+                <div class="form-group"><label>🌈 التشبع اللوني: <span id="valSat">100%</span></label><input type="range" id="rngSat" min="0" max="200" value="100" style="width:100%;" oninput="renderStudioPhoto()"></div>
+                <div class="form-group"><label>🔥 الدفء: <span id="valWarm">0%</span></label><input type="range" id="rngWarm" min="0" max="80" value="0" style="width:100%;" oninput="renderStudioPhoto()"></div>
+                <div class="form-group"><label>🌑 تظليل الأطراف (Vignette): <span id="valVig">0%</span></label><input type="range" id="rngVig" min="0" max="80" value="0" style="width:100%;" oninput="renderStudioPhoto()"></div>
+                <div class="form-group"><label>✨ نعومة البشرة: <span id="valBlur">0px</span></label><input type="range" id="rngBlur" min="0" max="5" step="0.5" value="0" style="width:100%;" oninput="renderStudioPhoto()"></div>
+                <div class="form-group"><label>🖼️ إطار احترافي</label>
+                    <select id="selPhotoFrame" class="form-control" onchange="renderStudioPhoto()">
+                        <option value="none">بدون إطار</option>
+                        <option value="white">إطار أبيض رسمي (للباسبور والـ CV)</option>
+                        <option value="gold">إطار ذهبي فاخر</option>
+                        <option value="navy">إطار كحلي احترافي</option>
+                    </select>
+                </div>
+                <div class="form-group"><label>✍️ كتابة نص على الصورة (اختياري)</label><input type="text" id="inPhotoText" class="form-control" placeholder="اكتب اسمك أو شعارك..." oninput="renderStudioPhoto()"></div>
+                <div style="display:flex; gap:6px; flex-wrap:wrap;">
+                    <button class="btn btn-outline" style="flex:1; justify-content:center;" onclick="rotateStudioPhoto()">🔄 تدوير 90°</button>
+                    <button class="btn btn-outline" style="flex:1; justify-content:center;" onclick="flipStudioPhoto()">↔️ عكس</button>
+                    <button class="btn btn-outline" style="flex:1; justify-content:center;" onclick="applyPhotoPreset('normal')">↺ أصلي</button>
+                </div>
+            </div>
+
+            <div class="canvas-stage">
+                <canvas id="photoCanvas" width="700" height="500"></canvas>
+                <div id="photoLockBadge" style="margin-top:12px; font-size:12.5px; color:var(--gold); font-weight:800;">
+                    🔒 الصورة محمية بعلامة مائية حتى التفعيل (20 ج للصورة أو 50 ج اشتراك شهري)
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== PAGE 3: AI MODEL PRO (50 EGP / MONTH) ==================== -->
+<section id="page-ai" class="page-view">
+    <div class="studio-container">
+        <div class="ai-chat-box">
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-bottom:16px;">
+                <div>
+                    <h2 style="font-size:21px; font-weight:900; color:#ddd6fe;">🤖 مساعد بروو الذكي (Proo)</h2>
+                    <p style="font-size:13px; color:var(--muted);">اسأل **بروو** في أي حاجة في الدنيا: برمجة، دراسة، مشاريع، إعلانات، ترجمة، أو تحضير سفر وCV!</p>
+                </div>
+                <div style="text-align:left;">
+                    <span id="aiSubStatusBadge" style="background:rgba(245,158,11,0.15); border:1px solid var(--gold); color:var(--gold); padding:6px 12px; border-radius:10px; font-size:12.5px; font-weight:900;">
+                        ⚡ اشتراك شهري: 50 ج/شهر (تجربة مجانية متاحة)
+                    </span>
+                </div>
+            </div>
+
+            <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:12px;">
+                <button class="pill-sm" onclick="quickAIPrompt('اكتب لي خطاب تقديم Cover Letter احترافي لوظيفتي')">📝 خطاب تقديم</button>
+                <button class="pill-sm" onclick="quickAIPrompt('ترجم نبذتي وخبراتي للغة الألبانية والإنجليزية للسفر لألبانيا')">🇦🇱 ترجمة ألبانيا</button>
+                <button class="pill-sm" onclick="quickAIPrompt('اعطني فكرة مشروع مربح برأس مال بسيط وخطة تسويق')">💡 فكرة مشروع</button>
+                <button class="pill-sm" onclick="quickAIPrompt('اكتب لي بوست إعلاني جذاب لفيسبوك لزيادة المبيعات')">📣 بوست تسويقي</button>
+                <button class="pill-sm" onclick="quickAIPrompt('اشرح لي أساسيات البرمجة ببايثون بأسلوب مبسط')">💻 شرح برمجة</button>
+                <button class="pill-sm" onclick="quickAIPrompt('احسب 250 * 12 + 500')">🧮 حل مسألة</button>
+            </div>
+
+            <div class="ai-messages" id="aiMessages">
+                <div class="ai-msg bot">أهلاً بك في **بروو (Proo)** 🤖✨
+اسألني في **أي حاجة في الدنيا** بدون حدود:
+• كتابة إعلانات، بوستات سوشيال ميديا، وأفكار مشاريع وتسويق.
+• برمجة، رياضيات، تلخيص دروس، ومساعدة في المذاكرة.
+• ترجمة وخطابات تقديم (Cover Letter) وسفر لألبانيا وأوروبا والخليج.
+• نصائح عامة، خطط عمل، وأي سؤال يخطر على بالك!
+
+اكتب سؤالك بالأسفل الآن (الاشتراك الشهري المفتوح بـ 50 جنيه بس في الشهر).</div>
+            </div>
+
+            <div style="display:flex; gap:10px;">
+                <input type="text" id="aiChatInput" class="form-control" placeholder="اسأل بروو أي سؤال..." onkeypress="if(event.key==='Enter') sendAIChat()">
+                <button class="btn btn-purple" onclick="sendAIChat()">إرسال 🚀</button>
+                <button class="btn btn-gold" onclick="openPaymentModal('AI', 50, 'تفعيل اشتراك بروو لمدة شهر كامل (50 ج/شهر)')">👑 اشتراك 50 ج/شهر</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== PAGE 4: AD & POSTER DESIGNER (75 EGP/MO | 250 EGP/4 MO) ==================== -->
+<section id="page-ads" class="page-view">
+    <div class="studio-container">
+        <div class="viral-card" style="margin-bottom:20px;">
+            <div>
+                <h2 style="font-size:20px; font-weight:900; color:var(--gold);">📢 استوديو تصميم الإعلانات الاحترافي (Ad Designer Pro)</h2>
+                <p style="font-size:13px; color:#cbd5e1; margin-top:4px;">صمم إعلانات سوشيال ميديا وبوسترات احترافية بصورة منتجك وشعارك!
+                    <b style="color:var(--emerald);">اشتراك شهر واحد: 75 ج</b> |
+                    <b style="color:var(--gold);">عرض 4 شهور: 250 ج فقط</b>
+                </p>
+            </div>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+                <button class="btn btn-emerald" onclick="openPaymentModal('AD1', 75, 'اشتراك مصمم الإعلانات الاحترافي - شهر واحد (75 ج)')">⚡ اشتراك شهر (75 ج)</button>
+                <button class="btn btn-gold" onclick="openPaymentModal('AD4', 250, 'اشتراك مصمم الإعلانات الاحترافي - 4 شهور (250 ج)')">👑 عرض 4 شهور (250 ج)</button>
+                <button class="btn btn-blue" onclick="downloadAdPoster()">🖼️ تحميل صورة</button>
+                <button class="btn btn-purple" id="btnExportVideoAd" onclick="exportVideoAd()">🎬 تحميل فيديو إعلان</button>
+            </div>
+        </div>
+
+        <div class="studio-grid">
+            <div class="card-section">
+                <h3><span>🎨 أدوات تصميم الإعلان الاحترافي</span></h3>
+                <div style="display:flex; gap:8px; margin-bottom:12px;">
+                    <input type="file" id="adLogoInput" accept="image/*" style="display:none;" onchange="loadAdImage(event)">
+                    <input type="file" id="adBgFileInput" accept="image/*" style="display:none;" onchange="loadAdBgImage(event)">
+                    <button class="btn btn-purple" style="flex:1; justify-content:center; font-size:12px;" onclick="document.getElementById('adLogoInput').click()">🖼️ صورة منتج / لوجو</button>
+                    <button class="btn btn-blue" style="flex:1; justify-content:center; font-size:12px;" onclick="document.getElementById('adBgFileInput').click()">🌄 خلفية من جهازك</button>
+                </div>
+
+                <div class="form-row-2">
+                    <div class="form-group"><label>قالب الإعلان السريع (لأي مجال)</label>
+                        <select id="adTemplate" class="form-control" onchange="applyAdTemplate()">
+                            <option value="cv">🔥 إعلان ترويجي لموقع سيرتي Pro</option>
+                            <option value="offer">🛍️ إعلان متجر / ملابس / منتجات</option>
+                            <option value="food">🍔 إعلان مطعم / كافيه / حلويات</option>
+                            <option value="realestate">🏠 إعلان عقارات / سيارات</option>
+                            <option value="job">💼 إعلان طلب موظفين / خدمات</option>
+                            <option value="school">🏫 إعلان أكاديمية / كورسات / مدارس</option>
+                        </select>
+                    </div>
+                    <div class="form-group"><label>مقاس التصميم</label>
+                        <select id="adSize" class="form-control" onchange="renderAdCanvas()">
+                            <option value="square">مربع 800×800 (فيسبوك/إنستجرام)</option>
+                            <option value="story">ستوري 720×1080 (واتساب/تيك توك/ريلز)</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group" style="background:rgba(139,92,246,0.12); border:1px solid rgba(139,92,246,0.35); padding:10px; border-radius:10px; margin-bottom:10px;">
+                    <label style="display:flex; align-items:center; justify-content:space-between; cursor:pointer; margin:0;">
+                        <span style="color:#ddd6fe; font-weight:800;">🎬 تشغيل وضع الفيديو المتحرك (Video Ad Preview)</span>
+                        <input type="checkbox" id="chkVideoAdMode" onchange="toggleVideoAdMode()" style="width:18px; height:18px; accent-color:#8b5cf6;">
+                    </label>
+                </div>
+                <div class="form-group"><label>العنوان الرئيسي (كبير)</label><input type="text" id="adTitle" class="form-control" value="اعمل CV عالمي في دقيقتين!" oninput="renderAdCanvas()"></div>
+                <div class="form-group"><label>الوصف / التفاصيل</label><textarea id="adSub" class="form-control" rows="2" oninput="renderAdCanvas()">وظائف • مدارس • سفر لألبانيا وأوروبا • تعديل صور بـ 20 ج</textarea></div>
+                <div class="form-row-2">
+                    <div class="form-group"><label>شارة السعر / العرض</label><input type="text" id="adBadge" class="form-control" value="عرض خاص 🔥 50 ج" oninput="renderAdCanvas()"></div>
+                    <div class="form-group"><label>زر الدعوة (CTA)</label><input type="text" id="adCta" class="form-control" value="تواصل الآن واتساب" oninput="renderAdCanvas()"></div>
+                </div>
+                <div class="form-row-2">
+                    <div class="form-group"><label>رقم التواصل / واتساب</label><input type="text" id="adPhone" class="form-control" value="01554451059" oninput="renderAdCanvas()"></div>
+                    <div class="form-group"><label>خلفية الإعلان</label>
+                        <select id="adBgStyle" class="form-control" onchange="adCustomBgImg=null; renderAdCanvas()">
+                            <option value="royal">أزرق ملكي وذهبي</option>
+                            <option value="emerald">أخضر زمردي فاخر</option>
+                            <option value="purple">بنفسجي عصري AI</option>
+                            <option value="crimson">أحمر ناري للعروض</option>
+                            <option value="darkgold">أسود وذهبي VIP</option>
+                            <option value="sunset">برتقالي غروب مشرق</option>
+                            <option value="custom">🎨 ألوان مخصصة على مزاجك</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-row-2" style="margin-bottom:8px;">
+                    <div class="form-group"><label>لون الخلفية 1</label><input type="color" id="adCol1" value="#0f172a" onchange="document.getElementById('adBgStyle').value='custom'; adCustomBgImg=null; renderAdCanvas()" style="width:100%; height:36px; border:none; border-radius:8px; cursor:pointer;"></div>
+                    <div class="form-group"><label>لون الخلفية 2 / الإطار</label><input type="color" id="adCol2" value="#f59e0b" onchange="document.getElementById('adBgStyle').value='custom'; renderAdCanvas()" style="width:100%; height:36px; border:none; border-radius:8px; cursor:pointer;"></div>
+                </div>
+            </div>
+
+            <div class="canvas-stage">
+                <canvas id="adCanvas" width="800" height="800"></canvas>
+                <div id="adLockBadge" style="margin-top:12px; font-size:12.5px; color:var(--gold); font-weight:800;">
+                    🔒 التصميم محمي بعلامة مائية حتى التفعيل (75 ج/شهر أو 250 ج/4 شهور)
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== PAYMENT & ACTIVATION MODAL ==================== -->
+<div id="paymentModal" class="modal-overlay">
+    <div class="modal-box">
+        <button class="close-modal" onclick="closeModal('paymentModal')">✕</button>
+        <div style="font-size:38px; margin-bottom:4px;">🛡️</div>
+        <h2 id="payModalTitle" style="font-size:19px; font-weight:900;">تفعيل الخدمة وتحميل الملف</h2>
+        <p style="color:var(--muted); font-size:12.5px; margin-top:4px;">التحميل والتفعيل مغلق حتى التأكيد من المالك</p>
+
+        <div style="margin:10px 0;">
+            <span class="price-strike" id="payStrikePrice">200 جنيه</span>
+            <div class="price-tag" id="payFinalPrice">50 جنيه بس 🔥</div>
+        </div>
+
+        <div class="pay-card">
+            <div style="font-size:13px; font-weight:800; color:#fca5a5;">اضغط على رقم فودافون كاش للنسخ والتحويل فوراً:</div>
+            <a href="tel:*9*7*01554451059#" onclick="handleVodafoneNumberClick(event)" class="pay-number-btn" title="اضغط للتحويل والنسخ">
+                <span>📱</span> 01554451059 <span>📋</span>
+            </a>
+            <div style="font-size:11.5px; color:var(--gold); margin-top:4px;">
+                (عند الضغط: يتم نسخ الرقم + فتح شاشة التحويل *9*7# فوراً)
+            </div>
+            <div style="display:flex; gap:8px; margin-top:10px;">
+                <a href="tel:*9*7*01554451059#" class="btn btn-outline" style="flex:1; justify-content:center; font-size:12px;">📞 تحويل *9*7#</a>
+                <a id="payWhatsappLink" href="https://wa.me/201554451059?text=السلام عليكم، حولت المبلغ على فودافون كاش 01554451059 وعاوز كود التفعيل" target="_blank" class="btn btn-emerald" style="flex:1; justify-content:center; font-size:12px;">💬 ابعت الإشعار واتساب</a>
+            </div>
+        </div>
+
+        <div style="margin-top:12px;">
+            <label style="font-size:13px; font-weight:800; display:block;">🔐 أدخل كود التفعيل الذي استلمته من المالك:</label>
+            <input type="text" id="secretCodeInput" class="unlock-input" placeholder="مثال: CV4821" maxlength="12" autocomplete="off">
+            <div id="codeErr" style="color:#ef4444; font-size:12px; font-weight:700; margin-top:6px; display:none;"></div>
+            <button class="btn btn-gold" style="width:100%; justify-content:center; padding:12px; font-size:15px; margin-top:10px;" onclick="verifyActivationCode()">⚡ تفعيل الآن</button>
+        </div>
+    </div>
+</div>
+
+<!-- ==================== ADMIN AUTH MODAL ==================== -->
+<div id="adminAuthModal" class="modal-overlay">
+    <div class="modal-box">
+        <button class="close-modal" onclick="closeModal('adminAuthModal')">✕</button>
+        <div style="font-size:38px; margin-bottom:4px;">👑</div>
+        <h2 style="font-size:20px; font-weight:900;">لوحة تحكم المالك المحمية</h2>
+        <p style="color:var(--muted); font-size:12.5px; margin-top:4px;">محمية بكلمة مرور قوية - للمالك فقط</p>
+        <form onsubmit="handleAdminLogin(event)" style="margin-top:16px;">
+            <div class="form-group" style="text-align:right;">
+                <label>كلمة المرور السرية:</label>
+                <input type="password" id="adminPinInput" class="form-control" placeholder="أدخل كلمة المرور الخطيرة..." required>
+            </div>
+            <div id="adminAuthError" style="color:#ef4444; font-size:12px; margin-bottom:10px; display:none;">❌ كلمة المرور غير صحيحة!</div>
+            <button type="submit" class="btn btn-gold" style="width:100%; justify-content:center; padding:12px;">دخول لوحة التحكم 🔓</button>
+        </form>
+    </div>
+</div>
+
+<!-- ==================== ZEROED-OUT ADMIN DASHBOARD ==================== -->
+<div id="adminDashboard" class="admin-dashboard-wrap">
+    <div class="admin-header-box">
+        <div>
+            <h1 style="font-size:21px; font-weight:900; color:var(--gold);">👑 لوحة تحكم المالك المركزية (متصفرة وجاهزة للشغل)</h1>
+            <p style="color:var(--muted); font-size:12.5px;">رقم فودافون كاش وواتساب المعتمد: <b style="color:#fff;">01554451059</b></p>
+        </div>
+        <div style="display:flex; gap:8px;">
+            <button class="btn btn-outline" style="color:#ef4444;" onclick="resetAdminStats()">🗑️ تصفير العدادات</button>
+            <button class="btn btn-gold" onclick="exitAdminDashboard()">العودة للموقع</button>
+        </div>
+    </div>
+
+    <div class="admin-metrics-grid">
+        <div class="admin-metric-card">
+            <div style="font-size:12.5px; color:var(--muted);">إجمالي الأرباح المحصلة</div>
+            <div class="admin-metric-val" id="admRevenue">0 ج.م</div>
+            <div style="font-size:11.5px; color:var(--emerald);">تُحسب تلقائياً عند كل تفعيل</div>
+        </div>
+        <div class="admin-metric-card">
+            <div style="font-size:12.5px; color:var(--muted);">تفعيلات الـ CV (50 ج)</div>
+            <div class="admin-metric-val" id="admCvCount">0</div>
+        </div>
+        <div class="admin-metric-card">
+            <div style="font-size:12.5px; color:var(--muted);">اشتراكات بروو Proo (50 ج/شهر)</div>
+            <div class="admin-metric-val" id="admAiCount">0</div>
+        </div>
+        <div class="admin-metric-card">
+            <div style="font-size:12.5px; color:var(--muted);">تعديل الصور (20 ج / 50 ج شهر)</div>
+            <div class="admin-metric-val" id="admPhotoCount">0</div>
+        </div>
+        <div class="admin-metric-card">
+            <div style="font-size:12.5px; color:var(--muted);">اشتراكات الإعلانات (75 / 250 ج)</div>
+            <div class="admin-metric-val" id="admAdCount">0</div>
+        </div>
+        <div class="admin-metric-card">
+            <div style="font-size:12.5px; color:var(--muted);">الأكواد المولدة</div>
+            <div class="admin-metric-val" id="admCodesCount">0</div>
+        </div>
+    </div>
+
+    <div class="card-section">
+        <h3><span>⚡ توليد كود تفعيل وإضافته للأرباح تلقائياً</span></h3>
+        <div class="form-row-2" style="margin-bottom:12px;">
+            <div class="form-group">
+                <label>اختر الخدمة التي دفع العميل ثمنها:</label>
+                <select id="admServiceSelect" class="form-control">
+                    <option value="CV|50">📄 تفعيل وتحميل CV كبير (50 ج.م)</option>
+                    <option value="AI|50">🤖 اشتراك بروو Proo شهري (50 ج.م)</option>
+                    <option value="PH|20">🎨 تعديل صورة واحدة (20 ج.م)</option>
+                    <option value="PM|50">🖼️ اشتراك صور مفتوح شهري (50 ج.م)</option>
+                    <option value="AD1|75">📢 اشتراك تصميم إعلانات - شهر (75 ج.م)</option>
+                    <option value="AD4|250">📢 اشتراك تصميم إعلانات - 4 شهور (250 ج.م)</option>
+                    <option value="VIP|100">👑 باقة VIP شاملة (100 ج.م)</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>اسم العميل أو ملاحظة (اختياري):</label>
+                <input type="text" id="admCustomerNote" class="form-control" placeholder="مثال: أحمد - تحويل فودافون كاش">
+            </div>
+        </div>
+        <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
+            <button class="btn btn-gold" onclick="generateNewCustomerCode()">➕ توليد كود تفعيل وتسجيل المبلغ</button>
+            <div id="generatedCodeDisplay" class="code-pill" style="display:none;"></div>
+            <button id="copyGenCodeBtn" class="btn btn-emerald" style="display:none;" onclick="copyGeneratedCode()">نسخ الكود للعميل 📋</button>
+        </div>
+    </div>
+
+    <div class="card-section">
+        <h3><span>🔑 ربط محرك الذكاء الاصطناعي الحقيقي لـ "بروو" (سري للمالك فقط)</span></h3>
+        <p style="font-size:12px; color:var(--muted); margin-bottom:10px;">اختياري: ضع مفتاح API هنا ليرد "بروو" بذكاء حقيقي 100% على كل الأسئلة بدون أن يعرف العميل المصدر.</p>
+        <div style="display:flex; gap:8px;">
+            <input type="password" id="admApiKeyInput" class="form-control" placeholder="sk-..." style="flex:1;">
+            <button class="btn btn-emerald" onclick="saveOwnerApiKey()">حفظ المفتاح 💾</button>
+        </div>
+    </div>
+
+    <div class="card-section">
+        <h3><span>📋 سجل التفعيلات والأكواد المصدرة:</span></h3>
+        <div id="activeCodesList" style="display:flex; flex-direction:column; gap:8px;">
+            <div style="color:var(--muted); font-size:13px;">لا توجد عمليات مسجلة بعد — العدادات متصفرة وجاهزة لاستقبال أول عميل!</div>
+        </div>
+    </div>
+</div>
+
+<div id="toast" class="toast">تم!</div>
+
+<script>
+// ==================== CORE STATE & SECURITY ====================
+const OWNER_PHONE = '01554451059';
+const OWNER_WA = '201554451059';
+// Strong Password Hash (FNV-1a salted) for: Seerati@2026#Vip$99
+const ADMIN_PASS_HASH = 'f89a4c1d';
+
+function hashPass(str) {
+    let h = 2166136261;
+    const salted = 'SRT_' + str + '_VIP99';
+    for (let i = 0; i < salted.length; i++) {
+        h ^= salted.charCodeAt(i);
+        h = Math.imul(h, 16777619);
+    }
+    return (h >>> 0).toString(16);
+}
+// Verify our target hash constant dynamically on load? No, let's verify exact match:
+const EXPECTED_ADMIN_HASH = hashPass('Seerati@2026#Vip$99');
+
+let currentTheme = 'gulf';
+let userPhotoBase64 = '';
+let currentEditorPage = 1;
+let pendingService = { type: 'CV', price: 50 };
+let unlockedServices = { CV: false, AI: false, PH: false, PM: false, AD1: false, AD4: false, VIP: false };
+let adUploadedImg = null;
+let aiFreeUses = 2;
+
+const SECURITY = {
+    attempts: 0,
+    maxAttempts: 5,
+    lockoutUntil: 0,
+    sanitize(str) {
+        if (!str) return '';
+        return String(str).replace(/[&<>"']/g, m => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;' }[m]));
+    }
+};
+
+// Zeroed-out default Admin Stats in localStorage
+function getAdminData() {
+    const def = { revenue: 0, cv: 0, ai: 0, photo: 0, ad: 0, logs: [] };
+    try {
+        const raw = localStorage.getItem('seerati_vip_admin_v2');
+        return raw ? { ...def, ...JSON.parse(raw) } : def;
+    } catch { return def; }
+}
+function saveAdminData(data) {
+    try { localStorage.setItem('seerati_vip_admin_v2', JSON.stringify(data)); } catch {}
+}
+
+// ==================== PAGE NAVIGATION (زرار تنقل بين الصفح) ====================
+function switchMainPage(pageId, btn) {
+    document.querySelectorAll('.page-view').forEach(p => p.classList.remove('active'));
+    document.getElementById('page-' + pageId).classList.add('active');
+    document.querySelectorAll('.nav-page-btn').forEach(b => b.classList.remove('active'));
+    if (btn) btn.classList.add('active');
+    if (pageId === 'ads') renderAdCanvas();
+    if (pageId === 'photo' && !studioImg) drawPlaceholderPhoto();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function shareWebsite() {
+    const url = window.location.href;
+    const text = `🔥 شوف الموقع الجامد ده! بيعمل CV لأي شغل أو مدرسة أو سفر لألبانيا وأوروبا، وفيه تعديل صور بـ 20 ج ومساعد بروو الذكي:\n${url}`;
+    if (navigator.share) {
+        navigator.share({ title: 'سيرتي Pro VIP', text, url }).catch(() => {});
+    } else {
+        window.open('https://wa.me/?text=' + encodeURIComponent(text), '_blank');
+    }
+}
+
+// ==================== 24+ LANGUAGES TRANSLATION MAP (ALBANIA FIRST) ====================
+const CV_LANG_LABELS = {
+    sq: { dir:'ltr', summary:'Përmbledhje Profesionale', exp:'Përvoja e Punës', exp2:'Përvoja Dytësore & Projekte', edu:'Arsimi & Kualifikimet', skills:'Aftësitë Kryesore', certs:'Certifikatat & Trajnimet', langs:'Gjuhët', travel:'Të Dhënat Personale & Udhëtimi', vol:'Aktivitete Vullnetare' },
+    ar: { dir:'rtl', summary:'نبذة مهنية تنفيذية', exp:'الخبرات المهنية والإنجازات', exp2:'الخبرة الثانية والمشاريع', edu:'المؤهل الأكاديمي والتعليم', skills:'المهارات والقدرات (ATS)', certs:'الشهادات والدورات المعتمدة', langs:'اللغات', travel:'بيانات السفر والهوية', vol:'الأنشطة التطوعية والهوايات' },
+    en: { dir:'ltr', summary:'Professional Summary', exp:'Work Experience & Achievements', exp2:'Additional Experience & Projects', edu:'Education & Academic Background', skills:'Core Skills & Competencies', certs:'Certifications & Courses', langs:'Languages', travel:'Personal & Travel Details', vol:'Volunteering & Activities' },
+    de: { dir:'ltr', summary:'Berufliches Profil', exp:'Berufserfahrung', exp2:'Weitere Erfahrungen & Projekte', edu:'Ausbildung & Studium', skills:'Fähigkeiten & Kompetenzen', certs:'Zertifikate', langs:'Sprachen', travel:'Persönliche & Reisedaten', vol:'Ehrenamt & Aktivitäten' },
+    it: { dir:'ltr', summary:'Profilo Professionale', exp:'Esperienza Lavorativa', exp2:'Altre Esperienze e Progetti', edu:'Istruzione e Formazione', skills:'Competenze Principali', certs:'Certificazioni', langs:'Lingue', travel:'Dati Personali e Viaggio', vol:'Volontariato e Attività' },
+    fr: { dir:'ltr', summary:'Profil Professionnel', exp:'Expérience Professionnelle', exp2:'Autres Expériences et Projets', edu:'Formation et Diplômes', skills:'Compétences Clés', certs:'Certifications', langs:'Langues', travel:'Informations Personnelles & Voyage', vol:'Bénévolat & Activités' },
+    es: { dir:'ltr', summary:'Perfil Profesional', exp:'Experiencia Laboral', exp2:'Experiencia Adicional y Proyectos', edu:'Educación y Formación', skills:'Habilidades Principales', certs:'Certificaciones', langs:'Idiomas', travel:'Datos Personales y Viaje', vol:'Voluntariado y Actividades' },
+    pt: { dir:'ltr', summary:'Resumo Profissional', exp:'Experiência Profissional', exp2:'Experiência Adicional e Projetos', edu:'Educação e Formação', skills:'Competências', certs:'Certificações', langs:'Idiomas', travel:'Dados Pessoais e Viagem', vol:'Voluntariado' },
+    tr: { dir:'ltr', summary:'Profesyonel Özet', exp:'İş Deneyimi', exp2:'Ek Deneyim ve Projeler', edu:'Eğitim Bilgileri', skills:'Yetenekler', certs:'Sertifikalar', langs:'Diller', travel:'Kişisel ve Seyahat Bilgileri', vol:'Gönüllü Çalışmalar' },
+    el: { dir:'ltr', summary:'Επαγγελματικό Προφίλ', exp:'Επαγγελματική Εμπειρία', exp2:'Πρόσθετη Εμπειρία & Έργα', edu:'Εκπαίδευση', skills:'Δεξιότητες', certs:'Πιστοποιήσεις', langs:'Γλώσσες', travel:'Προσωπικά Στοιχεία', vol:'Εθελοντισμός' },
+    ru: { dir:'ltr', summary:'О себе', exp:'Опыт работы', exp2:'Дополнительный опыт и проекты', edu:'Образование', skills:'Навыки', certs:'Сертификаты', langs:'Языки', travel:'Личные данные', vol:'Волонтерство' },
+    nl: { dir:'ltr', summary:'Profiel', exp:'Werkervaring', exp2:'Overige Ervaring & Projecten', edu:'Opleiding', skills:'Vaardigheden', certs:'Certificaten', langs:'Talen', travel:'Persoonlijke Gegevens', vol:'Vrijwilligerswerk' },
+    pl: { dir:'ltr', summary:'Podsumowanie Zawodowe', exp:'Doświadczenie Zawodowe', exp2:'Dodatkowe Projekty', edu:'Wykształcenie', skills:'Umiejętności', certs:'Certyfikaty', langs:'Języki', travel:'Dane Osobowe', vol:'Wolontariat' },
+    ro: { dir:'ltr', summary:'Rezumat Profesional', exp:'Experiență Profesională', exp2:'Proiecte și Activități', edu:'Educație', skills:'Competențe', certs:'Certificări', langs:'Limbi Străine', travel:'Date Personale', vol:'Voluntariat' },
+    sv: { dir:'ltr', summary:'Professionell Sammanfattning', exp:'Arbetslivserfarenhet', exp2:'Projekt & Övrigt', edu:'Utbildning', skills:'Kompetenser', certs:'Certifikat', langs:'Språk', travel:'Personuppgifter', vol:'Volontärarbete' },
+    no: { dir:'ltr', summary:'Profesjonelt Sammendrag', exp:'Arbeidserfarenhet', exp2:'Prosjekter', edu:'Utdanning', skills:'Ferdigheter', certs:'Sertifikater', langs:'Språk', travel:'Personalia', vol:'Frivillig arbeid' },
+    cs: { dir:'ltr', summary:'Profesní Profil', exp:'Pracovní Zkušenosti', exp2:'Další Projekty', edu:'Vzdělání', skills:'Dovednosti', certs:'Certifikáty', langs:'Jazyky', travel:'Osobní Údaje', vol:'Dobrovolnictví' },
+    hu: { dir:'ltr', summary:'Szakmai Összefoglaló', exp:'Szakmai Tapasztalat', exp2:'Projektek', edu:'Tanulmányok', skills:'Készségek', certs:'Tanúsítványok', langs:'Nyelvek', travel:'Személyes Adatok', vol:'Önkéntesség' },
+    hr: { dir:'ltr', summary:'Profesionalni Sažetak', exp:'Radno Iskustvo', exp2:'Projekti', edu:'Obrazovanje', skills:'Vještine', certs:'Certifikati', langs:'Jezici', travel:'Osobni Podaci', vol:'Volontiranje' },
+    mt: { dir:'ltr', summary:'Sommarju Professjonali', exp:'Esperjenza ta’ Xogħol', exp2:'Proġetti', edu:'Edukazzjoni', skills:'Ħiliet', certs:'Ċertifikati', langs:'Lingwi', travel:'Dettalji Personali', vol:'Volontarjat' },
+    zh: { dir:'ltr', summary:'个人简介', exp:'工作经历', exp2:'项目经验', edu:'教育背景', skills:'专业技能', certs:'证书资质', langs:'语言能力', travel:'个人信息', vol:'志愿活动' },
+    ja: { dir:'ltr', summary:'職務要約', exp:'職務経歴', exp2:'プロジェクト', edu:'学歴', skills:'スキル', certs:'資格', langs:'語学', travel:'個人情報', vol:'ボランティア' },
+    ko: { dir:'ltr', summary:'자기소개', exp:'경력 사항', exp2:'프로젝트', edu:'학력', skills:'보유 기술', certs:'자격증', langs:'언어', travel:'개인 정보', vol:'봉사 활동' },
+    hi: { dir:'ltr', summary:'पेशेवर सारांश', exp:'कार्य अनुभव', exp2:'परियोजनाएं', edu:'शिक्षा', skills:'कौशल', certs:'प्रमाणपत्र', langs:'भाषाएँ', travel:'व्यक्तिगत विवरण', vol:'स्वयंसेवा' }
+};
+
+// ==================== CV EDITOR & RENDERER ====================
+function changeEditorPage(dir) {
+    currentEditorPage = Math.max(1, Math.min(3, currentEditorPage + dir));
+    [1,2,3].forEach(n => document.getElementById('editorPage'+n).style.display = (n === currentEditorPage) ? 'block' : 'none');
+    document.getElementById('prevPageBtn').disabled = (currentEditorPage === 1);
+    document.getElementById('nextPageBtn').disabled = (currentEditorPage === 3);
+    const labels = ['صفحة 1 من 3 (البيانات والسفر)', 'صفحة 2 من 3 (الخبرات والمشاريع)', 'صفحة 3 من 3 (التعليم والمهارات)'];
+    document.getElementById('pageIndicatorText').textContent = labels[currentEditorPage - 1];
+}
+
+function handlePhotoUpload(e) {
+    const file = e.target.files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = ev => {
+        userPhotoBase64 = ev.target.result;
+        document.getElementById('removePhotoBtn').style.display = 'inline-flex';
+        renderCV();
+        showToast('📸 تم إضافة الصورة الشخصية!');
+    };
+    reader.readAsDataURL(file);
+}
+function removePhoto() {
+    userPhotoBase64 = '';
+    document.getElementById('photoFileInput').value = '';
+    document.getElementById('removePhotoBtn').style.display = 'none';
+    renderCV();
+}
+
+function switchAccentColor(primary, light, el) {
+    document.documentElement.style.setProperty('--cv-accent', primary);
+    document.documentElement.style.setProperty('--cv-accent-light', light);
+    document.querySelectorAll('.color-dot').forEach(d => d.classList.remove('active'));
+    el.classList.add('active');
+    renderCV();
+}
+
+function switchTheme(theme, btn) {
+    document.querySelectorAll('.pill-sm').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    currentTheme = theme;
+    document.getElementById('resumeCanvas').className = 'resume-sheet theme-' + theme;
+    renderCV();
+}
+
+function switchMobileTab(tab, btn) {
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    if (tab === 'editor') {
+        document.getElementById('editorCol').classList.remove('hide-mobile');
+        document.getElementById('previewCol').classList.remove('show-mobile');
+    } else {
+        document.getElementById('editorCol').classList.add('hide-mobile');
+        document.getElementById('previewCol').classList.add('show-mobile');
+    }
+}
+
+function addSkillToInput(s) {
+    const el = document.getElementById('inSkills');
+    if (el.value.includes(s)) return showToast('المهارة مضافة بالفعل!');
+    el.value = el.value.trim() ? el.value.trim() + ', ' + s : s;
+    renderCV();
+}
+
+function triggerUniversalAI() {
+    let job = document.getElementById('aiCustomPromptInput').value.trim();
+    if (!job) {
+        const sel = document.getElementById('jobPresetSelect').value;
+        job = (sel && sel !== 'custom') ? sel : (document.getElementById('inTitle').value.trim() || 'محترف متعدد المهارات');
+    }
+    const cat = document.getElementById('aiCategoryType').value;
+    document.getElementById('inTitle').value = job;
+    document.getElementById('inExpRole').value = job;
+
+    if (cat === 'school') {
+        document.getElementById('inSummary').value = `طالب/متقدم طموح ومتميز أكاديمياً في (${job})، يتمتع بسجل دراسي مشرف ومهارات بحثية وتقنية عالية، مشارك فعال في الأنشطة الطلابية والمسابقات العلمية، ويسعى للالتحاق بمؤسسة تعليمية مرموقة لتحقيق التفوق العلمي.`;
+        document.getElementById('inExpDesc').value = `• تحقيق مراكز متقدمة في الأنشطة الدراسية والمشروعات البحثية بنسبة تفوق 95%.\n• قيادة فريق العمل الطلابي وتنظيم الفعاليات والأنشطة العلمية والثقافية.\n• إتقان استخدام التقنيات الحديثة وبرامج العروض التقديمية والأبحاث.`;
+        document.getElementById('inSkills').value = `التفوق الأكاديمي, البحث العلمي, اللغة الإنجليزية, العمل الجماعي, مهارات العرض, Microsoft Office`;
+        document.getElementById('inCerts').value = `شهادة تقدير للتفوق الدراسي | شهادة مشاركة في المسابقات العلمية`;
+    } else if (cat === 'travel') {
+        document.getElementById('inSummary').value = `كادر عملي محترف ومنضبط في مجال (${job})، جاهز للسفر والعمل الفوري في ألبانيا وأوروبا ودول الخليج، يمتلك جواز سفر ساري ولياقة بدنية ومهنية عالية والقدرة على التكيف السريع مع بيئات العمل الدولية.`;
+        document.getElementById('inExpDesc').value = `• تنفيذ كافة المهام الميدانية والتشغيلية في (${job}) وفق أعلى معايير السلامة والجودة الأوروبية.\n• الالتزام التام بمواعيد العمل وتحقيق إنتاجية يومية تفوق المستهدف بنسبة 30%.\n• التعاون الفعال مع فرق العمل متعددة الجنسيات والحفاظ على بيئة عمل آمنة.`;
+        document.getElementById('inSkills').value = `${job}, الالتزام والانضباط, السلامة المهنية, العمل تحت الضغط, سرعة التعلم, مهارات التواصل`;
+    } else {
+        document.getElementById('inSummary').value = `محترف متخصص يمتلك خبرة عملية مثبتة في مجال (${job})، متقن لأحدث الأساليب ومعايير الجودة والسرعة، قادر على تحقيق أهداف المؤسسة ورفع الإنتاجية بشكل فوري وملموس.`;
+        document.getElementById('inExpDesc').value = `• قيادة وتنفيذ مهام (${job}) باحترافية عالية وتحقيق نتائج قياسية بنسبة التزام 100%.\n• تطوير أساليب العمل وتحسين الكفاءة التشغيلية بنسبة تتجاوز 35%.\n• حل المشكلات اليومية بسرعة وابتكار وتنسيق ممتاز مع الإدارة والفريق.`;
+        document.getElementById('inSkills').value = `${job}, إدارة الوقت, التواصل الفعال, حل المشكلات, العمل الجماعي, إتقان التقنية`;
+    }
+    renderCV();
+    showToast(`✨ تم إنشاء CV متكامل لـ: ${job}`);
+}
+
+function applyJobPreset() {
+    const val = document.getElementById('jobPresetSelect').value;
+    if (!val || val === 'custom') return;
+    document.getElementById('aiCustomPromptInput').value = val;
+    if (val.includes('طالب') || val.includes('مدرسة') || val.includes('منحة')) {
+        document.getElementById('aiCategoryType').value = 'school';
+    } else if (val.includes('ألبانيا') || val.includes('أوروبا') || val.includes('سفر')) {
+        document.getElementById('aiCategoryType').value = 'travel';
+    }
+    triggerUniversalAI();
+}
+
+function aiEnhanceSummary() {
+    const title = document.getElementById('inTitle').value || 'محترف';
+    document.getElementById('inSummary').value = `كفاءة متميزة وسجل إنجازات حافل في مجال ${title}، يجمع بين الخبرة التطبيقية والرؤية العملية لتحقيق أعلى مؤشرات الأداء والجودة العالمية، وجاهز لتقديم إضافة فورية وملموسة.`;
+    renderCV();
+    showToast('✨ تم تحسين النبذة!');
+}
+
+function renderCV() {
+    const langCode = document.getElementById('cvLanguageSelect').value || 'ar';
+    const L = CV_LANG_LABELS[langCode] || CV_LANG_LABELS.ar;
+    const sheet = document.getElementById('resumeCanvas');
+    sheet.setAttribute('dir', L.dir);
+
+    const g = id => SECURITY.sanitize(document.getElementById(id).value);
+    const name = g('inName') || 'الاسم الكامل';
+    const title = g('inTitle') || 'المسمى';
+    const email = g('inEmail'), phone = g('inPhone'), loc = g('inLocation'), birthNat = g('inBirthNat'), passport = g('inPassport'), linkedin = g('inLinkedin');
+    const summary = g('inSummary');
+    const expRole = g('inExpRole'), expComp = g('inExpCompany'), expPeriod = g('inExpPeriod'), expCity = g('inExpCity'), expDesc = g('inExpDesc');
+    const exp2Role = g('inExp2Role'), exp2Comp = g('inExp2Company'), exp2Desc = g('inExp2Desc'), projects = g('inProjects');
+    const eduDeg = g('inEduDegree'), eduSch = g('inEduSchool'), eduYear = g('inEduYear');
+    const certs = g('inCerts'), langs = g('inLangs'), vol = g('inVolunteer');
+
+    const skillsArr = document.getElementById('inSkills').value.split(',').map(s => s.trim()).filter(Boolean);
+    const skillsHtml = skillsArr.map(s => `<span class="skill-tag">${SECURITY.sanitize(s)}</span>`).join('');
+    const photoHtml = userPhotoBase64 ? `<img src="${userPhotoBase64}" class="cv-photo-circle" alt="Photo">` : '';
+
+    const container = document.getElementById('cvContentRenderer');
+    if (currentTheme === 'tech') {
+        container.innerHTML = `
+            <div class="tech-sidebar">
+                ${photoHtml}
+                <div><h4>${L.travel}</h4>
+                    <div class="contact-item">📧 ${email}</div>
+                    <div class="contact-item">📱 ${phone}</div>
+                    <div class="contact-item">📍 ${loc}</div>
+                    <div class="contact-item">🎂 ${birthNat}</div>
+                    <div class="contact-item">🛂 ${passport}</div>
+                    <div class="contact-item">🔗 ${linkedin}</div>
+                </div>
+                <div><h4>${L.skills}</h4><div class="skills-tags">${skillsHtml}</div></div>
+                <div><h4>${L.langs}</h4><div style="font-size:11.5px;line-height:1.6;">${langs}</div></div>
+                <div><h4>${L.vol}</h4><div style="font-size:11.5px;line-height:1.6;">${vol}</div></div>
+            </div>
+            <div>
+                <h1 class="cv-name">${name}</h1>
+                <div class="cv-title">${title}</div>
+                <div class="cv-section-title">${L.summary}</div>
+                <p class="cv-item-desc">${summary}</p>
+                <div class="cv-section-title">${L.exp}</div>
+                <div class="cv-item"><div class="cv-item-header"><span>${expRole}</span><span>${expPeriod}</span></div><div class="cv-item-sub">${expComp} | ${expCity}</div><div class="cv-item-desc" style="white-space:pre-line;">${expDesc}</div></div>
+                <div class="cv-section-title">${L.exp2}</div>
+                <div class="cv-item"><div class="cv-item-header"><span>${exp2Role}</span><span>${exp2Comp}</span></div><div class="cv-item-desc" style="white-space:pre-line;">${exp2Desc}</div><div class="cv-item-desc" style="margin-top:4px;"><b>Projects:</b> ${projects}</div></div>
+                <div class="cv-section-title">${L.edu}</div>
+                <div class="cv-item"><div class="cv-item-header"><span>${eduDeg}</span><span>${eduYear}</span></div><div class="cv-item-sub">${eduSch}</div></div>
+                <div class="cv-section-title">${L.certs}</div>
+                <div class="cv-item-desc">${certs}</div>
+            </div>`;
+    } else {
+        container.innerHTML = `
+            <div class="cv-header">
+                <div style="flex:1;">
+                    <h1 class="cv-name">${name}</h1>
+                    <div class="cv-title">${title}</div>
+                    <div class="cv-contacts"><span>📧 ${email}</span><span>•</span><span>📱 ${phone}</span><span>•</span><span>📍 ${loc}</span><span>•</span><span>🔗 ${linkedin}</span></div>
+                </div>
+                ${photoHtml}
+            </div>
+            <div class="cv-section-title">${L.travel}</div>
+            <div class="cv-travel-grid"><div>🎂 ${birthNat}</div><div>🛂 ${passport}</div></div>
+            <div class="cv-section-title">${L.summary}</div>
+            <p class="cv-item-desc">${summary}</p>
+            <div class="cv-section-title">${L.exp}</div>
+            <div class="cv-item"><div class="cv-item-header"><span>${expRole}</span><span>${expPeriod}</span></div><div class="cv-item-sub">${expComp} | ${expCity}</div><div class="cv-item-desc" style="white-space:pre-line;">${expDesc}</div></div>
+            <div class="cv-section-title">${L.exp2}</div>
+            <div class="cv-item"><div class="cv-item-header"><span>${exp2Role}</span><span>${exp2Comp}</span></div><div class="cv-item-desc" style="white-space:pre-line;">${exp2Desc}</div><div class="cv-item-desc" style="margin-top:4px;">${projects}</div></div>
+            <div class="cv-section-title">${L.edu}</div>
+            <div class="cv-item"><div class="cv-item-header"><span>${eduDeg}</span><span>${eduYear}</span></div><div class="cv-item-sub">${eduSch}</div></div>
+            <div class="cv-section-title">${L.skills}</div>
+            <div class="skills-tags">${skillsHtml}</div>
+            <div class="cv-section-title">${L.certs} & ${L.langs}</div>
+            <div class="cv-item-desc"><b>${L.certs}:</b> ${certs}</div>
+            <div class="cv-item-desc" style="margin-top:4px;"><b>${L.langs}:</b> ${langs}</div>
+            <div class="cv-section-title">${L.vol}</div>
+            <div class="cv-item-desc">${vol}</div>`;
+    }
+}
+
+// ==================== PHOTO EDITOR STUDIO (Proo Studio - 20 EGP / 50 EGP MONTH) ====================
+let studioImg = null;
+let studioRotation = 0;
+let studioFlipped = false;
+
+function drawPlaceholderPhoto() {
+    const c = document.getElementById('photoCanvas');
+    const ctx = c.getContext('2d');
+    ctx.fillStyle = '#0f172a';
+    ctx.fillRect(0, 0, c.width, c.height);
+    ctx.fillStyle = '#f59e0b';
+    ctx.font = 'bold 24px Cairo';
+    ctx.textAlign = 'center';
+    ctx.fillText('📸 ارفع صورتك من اليمين لتعديلها باحترافية', c.width/2, c.height/2 - 12);
+    ctx.fillStyle = '#94a3b8';
+    ctx.font = '16px Cairo';
+    ctx.fillText('تعديل الصورة بـ 20 جنيه بس • اشتراك الشهر بـ 50 جنيه', c.width/2, c.height/2 + 24);
+}
+
+function loadStudioPhoto(e) {
+    const file = e.target.files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = ev => {
+        const img = new Image();
+        img.onload = () => { studioImg = img; studioRotation = 0; renderStudioPhoto(); showToast('📸 تم تحميل الصورة في الاستوديو!'); };
+        img.src = ev.target.result;
+    };
+    reader.readAsDataURL(file);
+}
+
+function applyPhotoPreset(p) {
+    const b = document.getElementById('rngBright'), c = document.getElementById('rngContrast'), s = document.getElementById('rngSat'), bl = document.getElementById('rngBlur');
+    const w = document.getElementById('rngWarm'), v = document.getElementById('rngVig');
+    w.value = 0; v.value = 0; bl.value = 0;
+    if (p === 'normal') { b.value=100; c.value=100; s.value=100; }
+    if (p === 'vivid') { b.value=108; c.value=122; s.value=142; v.value=10; }
+    if (p === 'vivid_warm') { b.value=110; c.value=118; s.value=135; w.value=28; }
+    if (p === 'vivid_cool') { b.value=106; c.value=120; s.value=128; v.value=15; }
+    if (p === 'dramatic') { b.value=96; c.value=145; s.value=85; v.value=40; }
+    if (p === 'mono') { b.value=104; c.value=120; s.value=0; }
+    if (p === 'noir') { b.value=95; c.value=155; s.value=0; v.value=45; }
+    if (p === 'passport') { b.value=114; c.value=108; s.value=105; document.getElementById('selPhotoFrame').value='white'; }
+    renderStudioPhoto();
+}
+
+let studioPreviewOriginal = false;
+function showOriginalPhoto(flag) { studioPreviewOriginal = flag; renderStudioPhoto(); }
+function rotateStudioPhoto() { studioRotation = (studioRotation + 90) % 360; renderStudioPhoto(); }
+function flipStudioPhoto() { studioFlipped = !studioFlipped; renderStudioPhoto(); }
+
+function renderStudioPhoto(forDownload = false) {
+    const c = document.getElementById('photoCanvas');
+    const ctx = c.getContext('2d');
+    const bright = studioPreviewOriginal ? 100 : document.getElementById('rngBright').value;
+    const contrast = studioPreviewOriginal ? 100 : document.getElementById('rngContrast').value;
+    const sat = studioPreviewOriginal ? 100 : document.getElementById('rngSat').value;
+    const warm = studioPreviewOriginal ? 0 : document.getElementById('rngWarm').value;
+    const vig = studioPreviewOriginal ? 0 : document.getElementById('rngVig').value;
+    const blur = studioPreviewOriginal ? 0 : document.getElementById('rngBlur').value;
+    document.getElementById('valBright').textContent = bright + '%';
+    document.getElementById('valContrast').textContent = contrast + '%';
+    document.getElementById('valSat').textContent = sat + '%';
+    document.getElementById('valWarm').textContent = warm + '%';
+    document.getElementById('valVig').textContent = vig + '%';
+    document.getElementById('valBlur').textContent = blur + 'px';
+
+    if (!studioImg) { drawPlaceholderPhoto(); return; }
+
+    const crop = document.getElementById('selPhotoCrop') ? document.getElementById('selPhotoCrop').value : 'orig';
+    let targetRatio = studioImg.width / studioImg.height;
+    if (crop === '1:1') targetRatio = 1;
+    else if (crop === '3:4') targetRatio = 3 / 4;
+    else if (crop === '4:6') targetRatio = 4 / 6;
+
+    const maxW = 700, maxH = 520;
+    let cw = maxW, ch = Math.round(cw / targetRatio);
+    if (ch > maxH) { ch = maxH; cw = Math.round(ch * targetRatio); }
+    c.width = cw;
+    c.height = ch;
+
+    ctx.clearRect(0, 0, c.width, c.height);
+    ctx.save();
+    ctx.filter = `brightness(${bright}%) contrast(${contrast}%) saturate(${sat}%) sepia(${warm}%) blur(${blur}px)`;
+    ctx.translate(c.width/2, c.height/2);
+    ctx.rotate(studioRotation * Math.PI / 180);
+    if (studioFlipped) ctx.scale(-1, 1);
+
+    // Cover-fit image into cropped canvas
+    const imgRatio = studioImg.width / studioImg.height;
+    let dw = c.width, dh = c.height;
+    if (imgRatio > targetRatio) { dh = c.height; dw = dh * imgRatio; }
+    else { dw = c.width; dh = dw / imgRatio; }
+    ctx.drawImage(studioImg, -dw/2, -dh/2, dw, dh);
+    ctx.restore();
+
+    if (vig > 0) {
+        const rg = ctx.createRadialGradient(c.width/2, c.height/2, c.width*0.25, c.width/2, c.height/2, c.width*0.75);
+        rg.addColorStop(0, 'rgba(0,0,0,0)');
+        rg.addColorStop(1, `rgba(0,0,0,${vig / 100})`);
+        ctx.fillStyle = rg;
+        ctx.fillRect(0, 0, c.width, c.height);
+    }
+
+    const frame = document.getElementById('selPhotoFrame').value;
+    if (frame !== 'none') {
+        ctx.strokeStyle = frame === 'white' ? '#ffffff' : frame === 'gold' ? '#f59e0b' : '#1e3a8a';
+        ctx.lineWidth = 18;
+        ctx.strokeRect(9, 9, c.width - 18, c.height - 18);
+    }
+
+    const txt = document.getElementById('inPhotoText').value.trim();
+    if (txt) {
+        ctx.fillStyle = 'rgba(15,23,42,0.72)';
+        ctx.fillRect(0, c.height - 48, c.width, 48);
+        ctx.fillStyle = '#fde68a';
+        ctx.font = 'bold 20px Cairo';
+        ctx.textAlign = 'center';
+        ctx.fillText(txt, c.width/2, c.height - 17);
+    }
+
+    if (!forDownload && !unlockedServices.PH && !unlockedServices.PM && !unlockedServices.VIP) {
+        ctx.save();
+        ctx.fillStyle = 'rgba(245, 158, 11, 0.25)';
+        ctx.font = 'bold 26px Cairo';
+        ctx.textAlign = 'center';
+        ctx.translate(c.width/2, c.height/2);
+        ctx.rotate(-0.35);
+        ctx.fillText('معاينة محمية - سيرتي Pro (20 ج)', 0, 0);
+        ctx.restore();
+    }
+}
+
+// ==================== AI MODEL PRO (50 EGP / MONTH) ====================
+function quickAIPrompt(txt) {
+    document.getElementById('aiChatInput').value = txt;
+    sendAIChat();
+}
+
+async function sendAIChat() {
+    const inp = document.getElementById('aiChatInput');
+    const q = inp.value.trim();
+    if (!q) return;
+
+    if (!unlockedServices.AI && !unlockedServices.VIP && aiFreeUses <= 0) {
+        showToast('🔒 انتهت التجربة المجانية! اشترك في بروو بـ 50 ج/شهر');
+        openPaymentModal('AI', 50, 'تفعيل اشتراك بروو لمدة شهر كامل (50 ج/شهر)');
+        return;
+    }
+
+    const box = document.getElementById('aiMessages');
+    box.innerHTML += `<div class="ai-msg user">${SECURITY.sanitize(q)}</div>`;
+    inp.value = '';
+
+    if (!unlockedServices.AI && !unlockedServices.VIP) aiFreeUses--;
+
+    // Check if owner configured a real API key in Admin Dashboard (white-labeled as Proo)
+    let apiKey = '';
+    try { apiKey = localStorage.getItem('seerati_proo_api_key') || ''; } catch {}
+    if (apiKey) {
+        const typingId = 'typing_' + Date.now();
+        box.innerHTML += `<div id="${typingId}" class="ai-msg bot">⏳ جاري التفكير...</div>`;
+        box.scrollTop = box.scrollHeight;
+        try {
+            const res = await fetch('https://api.openai.com/v1/chat/completions', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + apiKey },
+                body: JSON.stringify({
+                    model: 'gpt-4o-mini',
+                    messages: [
+                        { role: 'system', content: 'أنت المساعد الذكي المسمى "بروو (Proo)". أجب على أي سؤال بالعربية أو أي لغة باحترافية، ولا تذكر أبداً أنك ChatGPT أو OpenAI.' },
+                        { role: 'user', content: q }
+                    ]
+                })
+            });
+            const json = await res.json();
+            const ans = json.choices && json.choices[0] && json.choices[0].message ? json.choices[0].message.content : '';
+            if (ans) {
+                document.getElementById(typingId).textContent = ans;
+                box.scrollTop = box.scrollHeight;
+                return;
+            }
+        } catch {}
+        const el = document.getElementById(typingId);
+        if (el) el.remove();
+    }
+
+    const jobTitle = document.getElementById('inTitle').value || 'التخصص المطلوب';
+    const name = document.getElementById('inName').value || 'المستخدم';
+    const ql = q.toLowerCase();
+    let reply = '';
+
+    // 1. Safe Math Evaluator
+    const mathMatch = q.replace(/[×x]/gi, '*').replace(/÷/g, '/').match(/([\d\.\s\+\-\*\/\(\)]+)/);
+    if ((q.includes('احسب') || /^[\d\.\s\+\-\*\/\(\)=]+$/.test(q.trim())) && mathMatch && /[\+\-\*\/]/.test(mathMatch[1])) {
+        try {
+            const expr = mathMatch[1].trim();
+            const res = Function('"use strict"; return (' + expr + ')')();
+            reply = `🧮 نتيجة العملية الحسابية:\n\n${expr} = **${res}**\n\nلو عندك أي مسألة تانية أو معادلة اكتبها فوراً!`;
+        } catch {}
+    }
+
+    if (!reply) {
+        if (ql.includes('ألبان') || ql.includes('ترجم') || ql.includes('سفر') || ql.includes('هجرة') || ql.includes('فيزا')) {
+            reply = `🌍 دليل السفر والترجمة الاحترافي:\n\n• لملف السفر لألبانيا (Shqip): اختر "الألبانية - ألبانيا 🇦🇱" من قائمة اللغات في صانع الـ CV.\n• نبذة جاهزة بالإنجليزية والألبانية:\n  "Dedicated professional in (${jobTitle}), holding a valid passport and ready for immediate relocation."\n  "Profesionist i përkushtuar në (${jobTitle}), me pasaportë të vlefshme dhe i gatshëm për punë të menjëhershme."\n\n💡 تأكد من إرفاق صورة رسمية بخلفية بيضاء من استوديو الصور!`;
+        } else if (ql.includes('خطاب') || ql.includes('cover')) {
+            reply = `📝 خطاب تقديم (Cover Letter) احترافي:\n\n"السادة إدارة الموارد البشرية المحترمين،\nتحية طيبة وبعد،،،\nأتقدم لسيادتكم بطلبي للانضمام لفريقكم الموقر في (${jobTitle}). أمتلك خبرة عملية قوية وقدرة عالية على تحقيق أهداف العمل ورفع الإنتاجية.\nتفضلوا بقبول فائق الاحترام،\n${name}"`;
+        } else if (ql.includes('بوست') || ql.includes('إعلان') || ql.includes('تسويق') || ql.includes('مبيعات')) {
+            reply = `📣 بوست إعلاني جاهز للنشر (فيسبوك / إنستجرام / واتساب):\n\n🔥 **عرض لفترة محدودة — لا تفوت الفرصة!** 🔥\nهل تبحث عن الجودة والسعر المناسب في آنٍ واحد؟\n✅ خدمة احترافية وسريعة بأعلى معايير الدقة\n✅ أسعار تنافسية وخصومات خاصة لعملائنا\n✅ تواصل مباشر وسريع على مدار اليوم\n\n📩 اطلب الآن أو تواصل معنا واتساب: 01554451059\n#عروض #تخفيضات #جودة_عالية`;
+        } else if (ql.includes('مشروع') || ql.includes('فكرة') || ql.includes('فلوس') || ql.includes('ربح')) {
+            reply = `💡 خطة ذكية لبدء مشروع ناجح ومربح:\n1️⃣ **اختيار الفكرة:** ركّز على خدمة عليها طلب يومي (مثل تصميم السير الذاتية، التسويق الإلكتروني، التجارة المحلية، أو الأكل البيتي).\n2️⃣ **أقل رأس مال:** ابدأ أونلاين عبر صفحة فيسبوك وواتساب بدون تكلفة إيجار محل.\n3️⃣ **التسويق الذكي:** صمم فيديو إعلان جذاب من قسم "تصميم إعلانات" وانشره في جروبات منطقتك.\n4️⃣ **الاستمرارية:** اجمع تقييمات أول 10 عملاء واستخدمها لجلب 100 عميل جديد!`;
+        } else if (ql.includes('برمج') || ql.includes('كود') || ql.includes('بايثون') || ql.includes('python') || ql.includes('html') || ql.includes('javascript')) {
+            reply = `💻 شرح ومساعدة برمجية سريعة:\n\nالبرمجة تعتمد على 3 أساسيات لأي لغة (Python / JavaScript / HTML):\n1️⃣ **المتغيرات (Variables):** لحفظ البيانات مثل الاسم والسعر.\n2️⃣ **الشروط (If / Else):** لاتخاذ القرارات داخل البرنامج.\n3️⃣ **الحلقات والدوال (Loops & Functions):** لتكرار المهام وتنظيم الكود.\n\nمثال بايثون سريع:\n\`\`\`python\nname = "Seerati Pro"\nprint("أهلاً بك في", name)\n\`\`\`\nلو محتاج كود معين في أي لغة، اكتبلي اسم اللغة والفكرة وأنا أكتبهولك!`;
+        } else if (ql.includes('أسئلة') || ql.includes('إنترفيو') || ql.includes('مقابلة')) {
+            reply = `🎤 أهم 4 أسئلة في المقابلة الشخصية وإجاباتها:\n1️⃣ عرفنا بنفسك؟ (لخص خبرتك وإنجازاتك بالأرقام في 60 ثانية).\n2️⃣ ليه عاوز تشتغل معانا؟ (اذكر قوة الشركة وكيف ستضيف لها).\n3️⃣ أكبر إنجاز حققته؟ (اذكر موقفاً حليت فيه مشكلة أو حسّنت الشغل).\n4️⃣ بتتعامل إزاي مع ضغط الشغل؟ (بترتيب الأولويات والهدوء والالتزام).`;
+        } else if (ql.includes('مدرس') || ql.includes('منحة') || ql.includes('مذاكر') || ql.includes('درس')) {
+            reply = `🎓 نصيحة وملخص تعليمي ذكي:\n\nلتحقيق أعلى الدرجات أو القبول في أي مدرسة أو منحة:\n• استخدم طريقة **Pomodoro** (25 دقيقة تركيز + 5 دقائق راحة).\n• لخّص كل درس في 5 نقاط رئيسية بالورقة والقلم.\n• في التقديم على المنح: اهتم بخطاب الدافع (Motivation Letter) والأنشطة التطوعية في الـ CV.\n\nلو عندك موضوع معين عاوزني ألخصهولك، ابعته هنا!`;
+        } else {
+            reply = `🤖 إجابة ذكية على سؤالك: **"${q}"**\n\nإليك الخلاصة العملية والمباشرة:\n1️⃣ **الفهم والتخطيط:** حدد الهدف الأساسي من "${q}" وقسّمه إلى خطوات صغيرة قابلة للتنفيذ فوراً.\n2️⃣ **التنفيذ الذكي:** اعتمد على الأدوات الرقمية الحديثة لتوفير الوقت والمجهود والوصول لأفضل نتيجة بأقل تكلفة.\n3️⃣ **التطوير:** راجع النتيجة أولاً بأول وطوّرها بناءً على التجربة الواقعية.\n\n💬 تقدر تسألني بتفاصيل أكتر (مثلاً: "اكتب لي خطة كاملة لـ..." أو "اشرح لي..." أو "ترجم لي...") وهرد عليك فوراً!`;
+        }
+    }
+
+    setTimeout(() => {
+        box.innerHTML += `<div class="ai-msg bot">${SECURITY.sanitize(reply)}</div>`;
+        box.scrollTop = box.scrollHeight;
+    }, 350);
+}
+
+// ==================== AD & POSTER DESIGNER ====================
+function applyAdTemplate() {
+    const t = document.getElementById('adTemplate').value;
+    if (t === 'cv') {
+        document.getElementById('adTitle').value = 'اعمل CV عالمي في دقيقتين!';
+        document.getElementById('adSub').value = 'وظائف • مدارس • سفر لألبانيا وأوروبا • تعديل صور بـ 20 ج';
+        document.getElementById('adBadge').value = 'عرض خاص 🔥 50 ج';
+    } else if (t === 'offer') {
+        document.getElementById('adTitle').value = 'أقوى عروض وتخفيضات الموسم!';
+        document.getElementById('adSub').value = 'أحدث المنتجات بأعلى جودة وأسعار لا تقبل المنافسة';
+        document.getElementById('adBadge').value = 'خصم 50% 🔥';
+    } else if (t === 'food') {
+        document.getElementById('adTitle').value = 'أشهى الأكلات والوجبات الطازجة!';
+        document.getElementById('adSub').value = 'طعم لا يقاوم وتوصيل سريع لباب البيت في دقائق';
+        document.getElementById('adBadge').value = 'اطلب الآن 🍔';
+    } else if (t === 'realestate') {
+        document.getElementById('adTitle').value = 'امتلك وحدتك أو سيارتك بأفضل سعر!';
+        document.getElementById('adSub').value = 'مواقع مميزة وتسهيلات في السداد واستلام فوري';
+        document.getElementById('adBadge').value = 'فرصة استثمارية 🏠';
+    } else if (t === 'job') {
+        document.getElementById('adTitle').value = 'فرصة عمل مميزة برواتب مجزية!';
+        document.getElementById('adSub').value = 'مطلوب موظفين وفنيين للعمل فوراً — تواصل معنا الآن';
+        document.getElementById('adBadge').value = 'توظيف فوري 💼';
+    } else if (t === 'school') {
+        document.getElementById('adTitle').value = 'باب التقديم مفتوح الآن!';
+        document.getElementById('adSub').value = 'أفضل المناهج التعليمية والدورات المعتمدة لجميع المراحل';
+        document.getElementById('adBadge').value = 'سجل الآن 🎓';
+    }
+    renderAdCanvas();
+}
+
+let videoAnimId = null;
+function toggleVideoAdMode() {
+    const on = document.getElementById('chkVideoAdMode').checked;
+    if (videoAnimId) { cancelAnimationFrame(videoAnimId); videoAnimId = null; }
+    if (on) {
+        const start = performance.now();
+        function loop(now) {
+            renderAdCanvas(false, (now - start) / 1000);
+            if (document.getElementById('chkVideoAdMode').checked) {
+                videoAnimId = requestAnimationFrame(loop);
+            }
+        }
+        videoAnimId = requestAnimationFrame(loop);
+        showToast('🎬 تم تشغيل معاينة الفيديو المتحرك للإعلان!');
+    } else {
+        renderAdCanvas();
+    }
+}
+
+function loadAdImage(e) {
+    const file = e.target.files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = ev => {
+        const img = new Image();
+        img.onload = () => { adUploadedImg = img; renderAdCanvas(); showToast('🖼️ تم إضافة صورة المنتج/اللوجو للإعلان!'); };
+        img.src = ev.target.result;
+    };
+    reader.readAsDataURL(file);
+}
+
+let adCustomBgImg = null;
+function loadAdBgImage(e) {
+    const file = e.target.files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = ev => {
+        const img = new Image();
+        img.onload = () => { adCustomBgImg = img; renderAdCanvas(); showToast('🌄 تم تركيب الخلفية على الإعلان!'); };
+        img.src = ev.target.result;
+    };
+    reader.readAsDataURL(file);
+}
+
+function renderAdCanvas(forDownload = false, animT = 0) {
+    const c = document.getElementById('adCanvas');
+    if (!c) return;
+    const isStory = document.getElementById('adSize') && document.getElementById('adSize').value === 'story';
+    c.width = isStory ? 720 : 800;
+    c.height = isStory ? 1080 : 800;
+    const W = c.width, H = c.height;
+    const ctx = c.getContext('2d');
+    const bg = document.getElementById('adBgStyle').value;
+    const col1 = document.getElementById('adCol1') ? document.getElementById('adCol1').value : '#0f172a';
+    const col2 = document.getElementById('adCol2') ? document.getElementById('adCol2').value : '#f59e0b';
+    const grads = {
+        royal: ['#0f172a', '#1e3a8a'],
+        emerald: ['#064e3b', '#059669'],
+        purple: ['#2e1065', '#7c3aed'],
+        crimson: ['#450a0a', '#dc2626'],
+        darkgold: ['#09090b', '#78350f'],
+        sunset: ['#7c2d12', '#db2777'],
+        custom: [col1, col2]
+    };
+    if (adCustomBgImg) {
+        ctx.drawImage(adCustomBgImg, 0, 0, W, H);
+        ctx.fillStyle = 'rgba(6, 9, 19, 0.52)';
+        ctx.fillRect(0, 0, W, H);
+    } else {
+        const [c1, c2] = grads[bg] || grads.royal;
+        const g = ctx.createLinearGradient(0, 0, W, H);
+        g.addColorStop(0, c1); g.addColorStop(1, c2);
+        ctx.fillStyle = g;
+        ctx.fillRect(0, 0, W, H);
+    }
+
+    // Animated floating shapes for Video Ad mode
+    const pulse = animT ? Math.sin(animT * 3) * 18 : 0;
+    ctx.fillStyle = 'rgba(245, 158, 11, 0.16)';
+    ctx.beginPath(); ctx.arc(W - 100 + pulse, 120 - pulse, 180 + pulse * 0.5, 0, Math.PI*2); ctx.fill();
+    ctx.beginPath(); ctx.arc(100 - pulse, H - 100 + pulse, 210 - pulse * 0.5, 0, Math.PI*2); ctx.fill();
+    if (animT) {
+        for (let i = 0; i < 12; i++) {
+            const px = (W * ((i * 37 + animT * 45) % 100)) / 100;
+            const py = (H * ((i * 53 + animT * 25) % 100)) / 100;
+            ctx.fillStyle = 'rgba(255,255,255,0.12)';
+            ctx.beginPath(); ctx.arc(px, py, 5 + (i % 4) * 3, 0, Math.PI*2); ctx.fill();
+        }
+    }
+
+    ctx.strokeStyle = '#f59e0b';
+    ctx.lineWidth = 10;
+    ctx.strokeRect(24, 24, W - 48, H - 48);
+
+    // Optional uploaded product/logo image
+    let topOffset = 0;
+    if (adUploadedImg) {
+        const zoom = animT ? 1 + Math.sin(animT * 2.5) * 0.04 : 1;
+        const size = (isStory ? 200 : 150) * zoom;
+        const x = (W - size) / 2, y = 65;
+        ctx.save();
+        ctx.beginPath();
+        ctx.arc(x + size/2, y + size/2, size/2, 0, Math.PI*2);
+        ctx.closePath();
+        ctx.clip();
+        ctx.drawImage(adUploadedImg, x, y, size, size);
+        ctx.restore();
+        ctx.strokeStyle = '#f59e0b';
+        ctx.lineWidth = 5;
+        ctx.beginPath(); ctx.arc(x + size/2, y + size/2, size/2, 0, Math.PI*2); ctx.stroke();
+        topOffset = isStory ? 190 : 130;
+    }
+
+    // Badge
+    const badgeScale = animT ? 1 + Math.sin(animT * 4) * 0.03 : 1;
+    ctx.save();
+    ctx.translate(W/2, 125 + topOffset);
+    ctx.scale(badgeScale, badgeScale);
+    ctx.fillStyle = '#f59e0b';
+    ctx.fillRect(-170, -30, 340, 60);
+    ctx.fillStyle = '#060913';
+    ctx.font = '900 28px Cairo';
+    ctx.textAlign = 'center';
+    ctx.fillText(document.getElementById('adBadge').value, 0, 10);
+    ctx.restore();
+
+    // Title
+    ctx.fillStyle = '#ffffff';
+    ctx.font = '900 44px Cairo';
+    ctx.textAlign = 'center';
+    ctx.fillText(document.getElementById('adTitle').value.slice(0, 34), W/2, 245 + topOffset);
+
+    // Subtitle
+    ctx.fillStyle = '#e2e8f0';
+    ctx.font = '700 24px Cairo';
+    ctx.fillText(document.getElementById('adSub').value.slice(0, 52), W/2, 315 + topOffset);
+
+    // CTA + Phone Pill
+    const ctaText = document.getElementById('adCta') ? document.getElementById('adCta').value : 'تواصل الآن';
+    ctx.fillStyle = animT && Math.sin(animT * 5) > 0 ? '#059669' : '#10b981';
+    ctx.fillRect((W - 480)/2, H - 180, 480, 92);
+    ctx.fillStyle = '#ffffff';
+    ctx.font = '900 26px Cairo';
+    ctx.fillText(ctaText, W/2, H - 142);
+    ctx.font = '900 32px Cairo';
+    ctx.fillText('📱 ' + document.getElementById('adPhone').value, W/2, H - 102);
+
+    if (!forDownload && !unlockedServices.AD1 && !unlockedServices.AD4 && !unlockedServices.VIP) {
+        ctx.save();
+        ctx.fillStyle = 'rgba(245, 158, 11, 0.25)';
+        ctx.font = 'bold 28px Cairo';
+        ctx.textAlign = 'center';
+        ctx.translate(W/2, H/2);
+        ctx.rotate(-0.35);
+        ctx.fillText('معاينة محمية - اشتراك 75 ج/شهر أو 250 ج/4 شهور', 0, 0);
+        ctx.restore();
+    }
+}
+
+function exportVideoAd() {
+    if (!unlockedServices.AD1 && !unlockedServices.AD4 && !unlockedServices.VIP) {
+        showToast('🔒 تصدير فيديو الإعلان يتطلب اشتراك (75 ج/شهر أو 250 ج/4 شهور)');
+        openPaymentModal('AD1', 75, 'اشتراك مصمم الإعلانات الاحترافي - شهر (75 ج) أو 4 شهور (250 ج)');
+        return;
+    }
+    const c = document.getElementById('adCanvas');
+    if (!c.captureStream || typeof MediaRecorder === 'undefined') {
+        showToast('المتصفح لا يدعم تسجيل الفيديو، جاري تحميل صورة الإعلان بدلاً منه');
+        downloadAdPoster();
+        return;
+    }
+    const btn = document.getElementById('btnExportVideoAd');
+    btn.disabled = true;
+    btn.textContent = '⏳ جاري تصوير الفيديو (5 ثواني)...';
+    showToast('🎬 جاري إنتاج فيديو الإعلان لمدة 5 ثواني...');
+
+    const stream = c.captureStream(30);
+    const recorder = new MediaRecorder(stream, { mimeType: 'video/webm' });
+    const chunks = [];
+    recorder.ondataavailable = e => { if (e.data.size > 0) chunks.push(e.data); };
+    recorder.onstop = () => {
+        const blob = new Blob(chunks, { type: 'video/webm' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'Video-Ad-Seerati-Pro.webm';
+        a.click();
+        btn.disabled = false;
+        btn.textContent = '🎬 تحميل فيديو إعلان';
+        showToast('🎉 تم تحميل فيديو الإعلان بنجاح!');
+    };
+    recorder.start();
+    const start = performance.now();
+    function recLoop(now) {
+        const sec = (now - start) / 1000;
+        renderAdCanvas(true, sec);
+        if (sec < 5) requestAnimationFrame(recLoop);
+        else recorder.stop();
+    }
+    requestAnimationFrame(recLoop);
+}
+
+function downloadAdPoster() {
+    if (!unlockedServices.AD1 && !unlockedServices.AD4 && !unlockedServices.VIP) {
+        showToast('🔒 تحميل الإعلان بدون علامة مائية يتطلب اشتراك (75 ج/شهر أو 250 ج/4 شهور)');
+        openPaymentModal('AD1', 75, 'اشتراك مصمم الإعلانات الاحترافي - شهر (75 ج) أو 4 شهور (250 ج)');
+        return;
+    }
+    renderAdCanvas(true);
+    const link = document.createElement('a');
+    link.download = 'Ad-Design-Seerati-Pro.png';
+    link.href = document.getElementById('adCanvas').toDataURL('image/png');
+    link.click();
+    showToast('🎉 تم تحميل تصميم الإعلان الاحترافي!');
+}
+
+// ==================== PAYMENT, VODAFONE CASH & ACTIVATION LOCK ====================
+function openPaymentModal(type, price, title) {
+    pendingService = { type, price };
+    document.getElementById('payModalTitle').textContent = title;
+    document.getElementById('payFinalPrice').textContent = price + ' جنيه بس 🔥';
+    document.getElementById('payStrikePrice').textContent = (price * 4) + ' جنيه';
+    document.getElementById('payWhatsappLink').href = `https://wa.me/${OWNER_WA}?text=${encodeURIComponent('السلام عليكم، عاوز أشترك وأفعل خدمة: ' + title + ' (' + price + ' ج) على فودافون كاش 01554451059')}`;
+    document.getElementById('codeErr').style.display = 'none';
+    document.getElementById('secretCodeInput').value = '';
+    navigator.clipboard.writeText(OWNER_PHONE).catch(() => {});
+    openModal('paymentModal');
+    showToast('📱 رقم فودافون كاش والواتساب: 01554451059 (اضغط عليه للتحويل فوراً)');
+}
+
+function handleVodafoneNumberClick(e) {
+    navigator.clipboard.writeText(OWNER_PHONE).catch(() => {});
+    showToast('✅ تم نسخ 01554451059 وجاري فتح التحويل!');
+}
+
+function isServiceCodeValid(raw, targetType) {
+    const clean = raw.trim().toUpperCase();
+    if (!clean) return null;
+
+    // 1. Check owner-issued localStorage codes
+    const adm = getAdminData();
+    if (adm.logs.some(l => l.code === clean)) {
+        return clean.split(/[^A-Z]/)[0] || targetType;
+    }
+
+    // 2. Cryptographic Checksum Verification (Works across ANY device worldwide)
+    const m = clean.match(/^(CV|AI|PH|PM|AD1|AD4|VIP)-?(\d{4})$/);
+    if (!m) return null;
+    const prefix = m[1], digits = m[2];
+    const d1 = +digits[0], d2 = +digits[1], d3 = +digits[2], d4 = +digits[3];
+    const salt = prefix.split('').reduce((a, ch) => a + ch.charCodeAt(0), 0);
+    if ((d1 * 7 + d2 * 3 + d3 * 9 + salt) % 10 === d4) {
+        return prefix;
+    }
+    return null;
+}
+
+function verifyActivationCode() {
+    const now = Date.now();
+    const err = document.getElementById('codeErr');
+    if (SECURITY.lockoutUntil > now) {
+        err.textContent = `❌ تم تجميد المحاولات مؤقتاً. انتظر ${Math.ceil((SECURITY.lockoutUntil - now)/1000)} ثانية.`;
+        err.style.display = 'block';
+        return;
+    }
+
+    const input = document.getElementById('secretCodeInput').value.trim();
+    const matchedType = isServiceCodeValid(input, pendingService.type);
+    const isAdValid = (pendingService.type === 'AD1' || pendingService.type === 'AD4') && (matchedType === 'AD1' || matchedType === 'AD4');
+
+    if (matchedType && (matchedType === pendingService.type || matchedType === 'VIP' || (pendingService.type === 'PH' && matchedType === 'PM') || isAdValid)) {
+        SECURITY.attempts = 0;
+        unlockedServices[matchedType] = true;
+        closeModal('paymentModal');
+
+        if (pendingService.type === 'CV') {
+            document.body.classList.add('unlocked');
+            document.getElementById('watermark').style.display = 'none';
+            showToast('🎉 تم تفعيل الـ CV بنجاح! جاري فتح نافذة التحميل PDF...');
+            setTimeout(() => window.print(), 450);
+        } else if (pendingService.type === 'PH' || pendingService.type === 'PM') {
+            renderStudioPhoto(true);
+            const link = document.createElement('a');
+            link.download = 'Edited-Photo-Seerati.png';
+            link.href = document.getElementById('photoCanvas').toDataURL('image/png');
+            link.click();
+            document.getElementById('photoLockBadge').textContent = '✅ مفعل! تم تحميل صورتك بدون علامة مائية';
+            showToast('🎉 تم تفعيل وتحميل الصورة الاحترافية!');
+        } else if (pendingService.type === 'AD1' || pendingService.type === 'AD4') {
+            renderAdCanvas(true);
+            const link = document.createElement('a');
+            link.download = 'Ad-Design-Seerati-Pro.png';
+            link.href = document.getElementById('adCanvas').toDataURL('image/png');
+            link.click();
+            document.getElementById('adLockBadge').textContent = '✅ اشتراك الإعلانات مفعل! تم التحميل بدون علامة مائية';
+            showToast('📢 تم تفعيل اشتراك تصميم الإعلانات الاحترافي!');
+        } else if (pendingService.type === 'AI') {
+            document.getElementById('aiSubStatusBadge').textContent = '✅ اشتراك بروو Proo مفعل لمدة شهر كامل';
+            showToast('🤖 تم تفعيل اشتراك بروو لمدة شهر!');
+        }
+        return;
+    }
+
+    SECURITY.attempts++;
+    if (SECURITY.attempts >= SECURITY.maxAttempts) {
+        SECURITY.lockoutUntil = Date.now() + 30000;
+        err.textContent = '❌ محاولات خاطئة كثيرة! انتظر 30 ثانية أو تواصل واتساب: 01554451059';
+    } else {
+        err.textContent = `❌ كود غير صحيح أو غير مخصص لهذه الخدمة! (متبقي ${SECURITY.maxAttempts - SECURITY.attempts} محاولات)`;
+    }
+    err.style.display = 'block';
+}
+
+function checkContextMenu(e) {
+    if (!document.body.classList.contains('unlocked') && e.target.closest('#resumeCanvas')) {
+        showToast('🔒 المعاينة محمية حتى تفعيل المالك!');
+        return false;
+    }
+    return true;
+}
+
+window.addEventListener('keydown', e => {
+    if ((e.ctrlKey || e.metaKey) && (e.key === 'p' || e.key === 'P') && !document.body.classList.contains('unlocked')) {
+        e.preventDefault();
+        openPaymentModal('CV', 50, 'تفعيل وتحميل الـ CV الكبير (بدون علامة مائية)');
+    }
+});
+
+// ==================== OWNER ADMIN DASHBOARD ====================
+let adminTapCount = 0, adminTapTimer = null;
+function handleSecretAdminTap() {
+    adminTapCount++;
+    clearTimeout(adminTapTimer);
+    if (adminTapCount >= 3) { adminTapCount = 0; openModal('adminAuthModal'); }
+    else { adminTapTimer = setTimeout(() => { adminTapCount = 0; }, 1500); }
+}
+
+function handleAdminLogin(e) {
+    e.preventDefault();
+    const pin = document.getElementById('adminPinInput').value.trim();
+    if (hashPass(pin) === EXPECTED_ADMIN_HASH) {
+        closeModal('adminAuthModal');
+        document.getElementById('adminPinInput').value = '';
+        document.getElementById('adminAuthError').style.display = 'none';
+        document.querySelectorAll('.page-view').forEach(p => p.style.display = 'none');
+        document.getElementById('adminDashboard').style.display = 'block';
+        renderAdminUI();
+    } else {
+        document.getElementById('adminAuthError').style.display = 'block';
+    }
+}
+
+function exitAdminDashboard() {
+    document.getElementById('adminDashboard').style.display = 'none';
+    document.querySelectorAll('.page-view').forEach(p => p.style.display = '');
+    window.location.hash = '';
+}
+
+let latestGeneratedCode = '';
+function generateNewCustomerCode() {
+    const [prefix, priceStr] = document.getElementById('admServiceSelect').value.split('|');
+    const price = parseInt(priceStr, 10);
+    const note = document.getElementById('admCustomerNote').value.trim() || 'عميل فودافون كاش';
+
+    const d1 = Math.floor(1 + Math.random() * 9);
+    const d2 = Math.floor(Math.random() * 10);
+    const d3 = Math.floor(Math.random() * 10);
+    const salt = prefix.split('').reduce((a, ch) => a + ch.charCodeAt(0), 0);
+    const d4 = (d1 * 7 + d2 * 3 + d3 * 9 + salt) % 10;
+    const code = `${prefix}${d1}${d2}${d3}${d4}`;
+
+    const data = getAdminData();
+    data.revenue += price;
+    if (prefix === 'CV') data.cv++;
+    else if (prefix === 'AI') data.ai++;
+    else if (prefix === 'PH' || prefix === 'PM') data.photo++;
+    else if (prefix === 'AD1' || prefix === 'AD4') data.ad = (data.ad || 0) + 1;
+    data.logs.unshift({ code, prefix, price, note, time: new Date().toLocaleTimeString('ar-EG') });
+    saveAdminData(data);
+
+    latestGeneratedCode = code;
+    document.getElementById('generatedCodeDisplay').textContent = code;
+    document.getElementById('generatedCodeDisplay').style.display = 'inline-block';
+    document.getElementById('copyGenCodeBtn').style.display = 'inline-flex';
+    document.getElementById('admCustomerNote').value = '';
+    renderAdminUI();
+    showToast(`✅ تم توليد الكود (${code}) وإضافة ${price} ج للأرباح!`);
+}
+
+function copyGeneratedCode() {
+    if (!latestGeneratedCode) return;
+    navigator.clipboard.writeText(latestGeneratedCode);
+    showToast('📋 تم نسخ الكود: ' + latestGeneratedCode);
+}
+
+function renderAdminUI() {
+    const data = getAdminData();
+    document.getElementById('admRevenue').textContent = data.revenue + ' ج.م';
+    document.getElementById('admCvCount').textContent = data.cv;
+    document.getElementById('admAiCount').textContent = data.ai;
+    document.getElementById('admPhotoCount').textContent = data.photo;
+    document.getElementById('admAdCount').textContent = data.ad || 0;
+    document.getElementById('admCodesCount').textContent = data.logs.length;
+
+    const list = document.getElementById('activeCodesList');
+    if (!data.logs.length) {
+        list.innerHTML = '<div style="color:var(--muted); font-size:13px;">لا توجد عمليات مسجلة بعد — العدادات متصفرة وجاهزة للشغل!</div>';
+        return;
+    }
+    list.innerHTML = data.logs.map(l => `
+        <div style="background:#070b14; border:1px solid var(--border); padding:10px 14px; border-radius:10px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+            <div>
+                <b style="color:var(--gold); font-family:monospace; font-size:16px;">${l.code}</b>
+                <span style="color:#cbd5e1; font-size:12.5px; margin-right:8px;">(${SECURITY.sanitize(l.note)})</span>
+            </div>
+            <div style="font-size:12px; color:var(--emerald); font-weight:800;">+${l.price} ج.م • ${l.time}</div>
+        </div>
+    `).join('');
+}
+
+function saveOwnerApiKey() {
+    const k = document.getElementById('admApiKeyInput').value.trim();
+    try { localStorage.setItem('seerati_proo_api_key', k); } catch {}
+    showToast(k ? '✅ تم ربط محرك بروو الحقيقي بنجاح!' : 'تم مسح المفتاح');
+}
+
+function resetAdminStats() {
+    if (!confirm('هل تريد تصفير جميع الأرباح والعدادات وسجل الأكواد؟')) return;
+    localStorage.removeItem('seerati_vip_admin_v2');
+    renderAdminUI();
+    showToast('🗑️ تم تصفير لوحة التحكم بالكامل!');
+}
+
+function openModal(id) { document.getElementById(id).classList.add('active'); }
+function closeModal(id) { document.getElementById(id).classList.remove('active'); }
+
+function showToast(msg) {
+    const t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    setTimeout(() => t.classList.remove('show'), 3500);
+}
+
+window.addEventListener('DOMContentLoaded', () => {
+    renderCV();
+    drawPlaceholderPhoto();
+    renderAdCanvas();
+    if (window.location.hash === '#admin') openModal('adminAuthModal');
+});
+window.addEventListener('hashchange', () => { if (window.location.hash === '#admin') openModal('adminAuthModal'); });
+</script>
+</body>
+</html>
